@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Escaping the Indicator Trap — Cali VSM–SD Open Science Flight Simulator (2010–2040)</title>
+  <title>Escaping the Indicator Trap — Cali VSM–SD Open Science Flight Simulator R1 (2010–2040)</title>
 
   <!-- Tailwind CSS CDN & Google Fonts (Inter + JetBrains Mono) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -66,7 +66,6 @@
       font-size: 0.82rem;
       line-height: 1.55;
     }
-    /* Custom subtle scrollbars for panels and tables */
     ::-webkit-scrollbar { width: 7px; height: 7px; }
     ::-webkit-scrollbar-track { background: #f1f5f9; }
     ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
@@ -75,7 +74,7 @@
 </head>
 <body class="antialiased selection:bg-teal-100 selection:text-navy-900">
 
-  <!-- Toast Notification (Non-blocking replacement for alert) -->
+  <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-3 opacity-0">
     <div class="flex items-center gap-2.5 bg-navy-900 text-white text-xs font-medium px-4 py-3 rounded-xl shadow-xl border border-slate-700">
       <span id="toast-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
@@ -94,8 +93,8 @@
         </div>
         <div>
           <div class="flex items-center gap-2">
-            <span class="text-[10px] uppercase tracking-widest font-semibold text-teal-300">Open Science Flight Simulator</span>
-            <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-medium rounded-full bg-slate-800 text-slate-300 border border-slate-700">Systems (MDPI)</span>
+            <span class="text-[10px] uppercase tracking-widest font-semibold text-teal-300">Open Science Flight Simulator · R1</span>
+            <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-medium rounded-full bg-slate-800 text-slate-300 border border-slate-700">Systems (MDPI) · systems-4722937</span>
           </div>
           <h1 class="text-sm sm:text-base font-bold tracking-tight leading-snug">Escaping the Indicator Trap · Santiago de Cali (2010–2040)</h1>
         </div>
@@ -121,18 +120,18 @@
       <div class="grid lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-8 space-y-3">
           <div class="flex flex-wrap items-center gap-2 text-[11px]">
-            <span class="px-2.5 py-0.5 rounded-full bg-teal-500/20 text-teal-300 border border-teal-500/30 font-semibold">VSM + System Dynamics</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-teal-500/20 text-teal-300 border border-teal-500/30 font-semibold">VSM + System Dynamics (R1)</span>
             <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">Euler Integration (&Delta;t = 0.25 yr)</span>
-            <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">Calibrated 2010–2026 (DANE / DAPM)</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">SDI + ICE + Demand Channel (&eta;<sub>PIB</sub>)</span>
             <a href="https://doi.org/10.5281/zenodo.22962097" target="_blank" rel="noopener" class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition font-medium">
               Zenodo DOI: 10.5281/zenodo.22962097
             </a>
           </div>
           <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
-            Interactive Policy Sandbox: Reactive Welfare, Defensive Informality, and Viable Municipal Governance
+            Interactive Policy Sandbox: Reactive Welfare, Labor Informality, Structural Deprivation Index (SDI), and Employment Quality (ICE)
           </h2>
           <p class="text-sm text-slate-300 leading-relaxed max-w-3xl">
-            Between 2020 and 2024, official extreme monetary poverty in Santiago de Cali fell from <strong>13.3% to 6.1%</strong>, yet labor informality remained rigidly entrenched above <strong>45–51%</strong>. Explore the calibrated continuous-time ODE model behind our <em>Systems</em> (MDPI) study to test how municipal welfare governance, punitive Sisb&eacute;n/RUI audits, youth capability ring-fencing, and multidimensional metrics reshape Cali's socioeconomic trajectory through <strong>2040</strong>.
+            Between 2020 and 2024, official extreme monetary poverty in Santiago de Cali fell from <strong>13.3% to 6.1%</strong>, yet labor informality remained rigidly entrenched above <strong>45–51%</strong>. Explore the calibrated continuous-time ODE model behind our <em>Systems</em> (MDPI) R1 study—now featuring the <strong>Structural Deprivation Index (SDI)</strong> and the <strong>R1 aggregate demand contraction channel (&eta;<sub>PIB</sub>, Runs 417–421)</strong>—to test municipal governance reforms through <strong>2040</strong>.
           </p>
         </div>
 
@@ -142,7 +141,7 @@
             <strong>Parra Valencia, J. A.</strong><sup>1,2,*</sup>, Mar&iacute;n, B.<sup>1</sup>, Pab&oacute;n, S.<sup>1</sup>, &amp; Mossos, N.<sup>1</sup>
           </p>
           <p class="text-[11px] text-slate-400">
-            <sup>1</sup>Instituci&oacute;n Universitaria Antonio Jos&eacute; Camacho (Cali) &bull; <sup>2</sup>Universidad Aut&oacute;noma de Bucaramanga
+            <sup>1</sup>Instituci&oacute;n Universitaria Antonio Jos&eacute; Camacho (UNIAJC, Cali) &bull; <sup>2</sup>Universidad Aut&oacute;noma de Bucaramanga (UNAB)
           </p>
           <div class="pt-2 border-t border-slate-700 flex flex-wrap gap-2">
             <a href="#documentation" class="px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-medium transition">Read Model Docs</a>
@@ -159,7 +158,7 @@
   <main id="simulator" class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
     <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
       <div>
-        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Interactive Simulation Engine (Runs 249–255)</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Interactive Simulation Engine (Runs 249–255 &amp; R1 Runs 417–421)</span>
         <h2 class="text-xl sm:text-2xl font-extrabold text-navy-900">1. Policy Counterfactual Flight Simulator (2010–2040)</h2>
       </div>
       <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -178,12 +177,12 @@
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 mb-6">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
         <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Select a Published Paper Scenario (Activated Cleanly in 2026):</span>
-        <span id="active-preset-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-navy-50 text-navy-800 border border-navy-100">Active: 01 Baseline (Run 249)</span>
+        <span id="active-preset-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-navy-50 text-navy-800 border border-navy-100">Active: 01 Baseline (Run 249 / 417)</span>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2" id="preset-buttons">
         <button data-preset="baseline" onclick="applyPreset('baseline')" class="preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border transition text-left">
           <div class="font-bold">01 Baseline</div>
-          <div class="text-[10px] opacity-80">Run 249 · Inertia</div>
+          <div class="text-[10px] opacity-80">Run 249/417 · Inertia</div>
         </button>
         <button data-preset="punitive" onclick="applyPreset('punitive')" class="preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border transition text-left">
           <div class="font-bold">02 Punitive</div>
@@ -194,7 +193,7 @@
           <div class="text-[10px] opacity-80">Run 251 · S4 Floor</div>
         </button>
         <button data-preset="optimal" onclick="applyPreset('optimal')" class="preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border transition text-left">
-          <div class="font-bold">04a MPI Optimal</div>
+          <div class="font-bold">04a SDI Optimal</div>
           <div class="text-[10px] opacity-80">Run 252 · Full VSM</div>
         </button>
         <button data-preset="pragmatic" onclick="applyPreset('pragmatic')" class="preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border transition text-left">
@@ -206,8 +205,8 @@
           <div class="text-[10px] opacity-80">Run 254 · I_NNAJ = 0</div>
         </button>
         <button data-preset="extreme2" onclick="applyPreset('extreme2')" class="preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border transition text-left">
-          <div class="font-bold">Extreme 2</div>
-          <div class="text-[10px] opacity-80">Run 255 · -50% GDP</div>
+          <div class="font-bold">Extreme 2 (R1)</div>
+          <div class="text-[10px] opacity-80">Run 420 · -50% GDP</div>
         </button>
       </div>
     </div>
@@ -238,11 +237,11 @@
               Monetary Poverty
             </button>
             <button id="btn-s5-mpi" onclick="setS5Paradigm(1)" class="px-2.5 py-2 rounded-lg text-[11px] font-semibold border transition">
-              Adjusted MPI
+              Multidimensional (SDI)
             </button>
           </div>
           <p class="text-[11px] text-slate-600 leading-snug">
-            Determines whether municipal success (<em>S<sub>exito</sub></em>) tracks lagged monetary indigence or structural <em>MPI<sub>Adjusted</sub></em> [Eq. (13)].
+            Determines whether municipal success (<em>S<sub>exito</sub></em>) tracks lagged monetary indigence or structural multidimensional deprivation (<em>SDI</em>) [Eq. (13)].
           </p>
         </div>
 
@@ -254,7 +253,7 @@
           </div>
           <input id="sl-nnaj" type="range" min="0" max="40" step="1" value="14" oninput="onCustomSlider()" class="w-full" />
           <div class="flex justify-between text-[10px] text-slate-500 font-mono">
-            <span>0% (Ext 1)</span><span>14% (Base)</span><span>25% (Rule)</span><span>35% (MPI)</span>
+            <span>0% (Ext 1)</span><span>14% (Base)</span><span>25% (Rule)</span><span>35% (SDI)</span>
           </div>
           <p class="text-[11px] text-slate-600 leading-snug">
             Minimum share of executable treasury statutorily protected for youth human capital (<em>I<sub>NNAJ</sub></em>).
@@ -294,7 +293,7 @@
           </label>
         </div>
 
-        <!-- Lever 5: Maturation Delay & Macroeconomic Context -->
+        <!-- Lever 5: Maturation Delay, Macro Context & R1 Demand Channel -->
         <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
           <div class="space-y-1">
             <div class="flex items-center justify-between text-xs">
@@ -312,10 +311,22 @@
             <input id="sl-gdp" type="range" min="1.0" max="4.5" step="0.1" value="2.0" oninput="onCustomSlider()" class="w-full" />
           </div>
 
-          <label class="flex items-center justify-between text-[11px] text-slate-700 cursor-pointer pt-1 border-t border-slate-200">
-            <span class="font-medium text-amber-800">Extreme 2: Permanent -50% GDP Shock</span>
-            <input type="checkbox" id="chkGdpShock" onchange="onCustomSlider()" class="w-4 h-4 accent-amber-600 rounded" />
-          </label>
+          <div class="pt-2 border-t border-slate-200 space-y-2">
+            <label class="flex items-center justify-between text-[11px] text-slate-700 cursor-pointer">
+              <span class="font-bold text-amber-800">Extreme 2: Permanent -50% GDP Shock</span>
+              <input type="checkbox" id="chkGdpShock" onchange="onCustomSlider()" class="w-4 h-4 accent-amber-600 rounded" />
+            </label>
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-semibold text-slate-700">R1 Demand-Channel Elasticity (&eta;<sub>PIB</sub>)</span>
+                <span id="lbl-etapib" class="font-mono font-bold text-amber-800">0.85</span>
+              </div>
+              <input id="sl-etapib" type="range" min="0.00" max="1.10" step="0.05" value="0.85" oninput="onCustomSlider()" class="w-full" />
+              <div class="flex justify-between text-[10px] text-slate-500 font-mono">
+                <span>0.00 (Off)</span><span>0.60</span><span>0.85 (R1)</span><span>1.10</span>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="flex gap-2 pt-1">
@@ -352,7 +363,7 @@
           </div>
 
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
-            <div class="text-[11px] font-semibold text-slate-500">Adjusted MPI (2040)</div>
+            <div class="text-[11px] font-semibold text-slate-500">Structural Deprivation (SDI)</div>
             <div class="flex items-baseline gap-2 mt-1">
               <span id="kpi-mpi" class="text-2xl font-extrabold text-indigo-700">0.439</span>
               <span id="kpi-mpi-delta" class="text-[11px] font-semibold text-slate-500">Baseline</span>
@@ -395,7 +406,6 @@
 
         <!-- 6 Interactive Charts (2x3 Responsive Grid) -->
         <div class="grid md:grid-cols-2 gap-4">
-          <!-- Chart 1: Informality -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center justify-between mb-2">
               <h4 class="text-xs font-bold text-navy-900">(a) Urban Labor Informality Rate (%)</h4>
@@ -404,7 +414,6 @@
             <div class="h-56"><canvas id="chartInformality"></canvas></div>
           </div>
 
-          <!-- Chart 2: Human Capital -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center justify-between mb-2">
               <h4 class="text-xs font-bold text-navy-900">(b) Youth Human Capital Stock (C<sub>H</sub>, CIU)</h4>
@@ -413,16 +422,14 @@
             <div class="h-56"><canvas id="chartCapabilities"></canvas></div>
           </div>
 
-          <!-- Chart 3: Policy Indices (MPI_Adj & ICE) -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center justify-between mb-2">
-              <h4 class="text-xs font-bold text-navy-900">(c) Policy Indices: MPI<sub>Adjusted</sub> &amp; ICE</h4>
+              <h4 class="text-xs font-bold text-navy-900">(c) Policy Indices: SDI &amp; ICE</h4>
               <span class="text-[10px] font-mono text-slate-500">C<sub>ref,ind</sub> = 2.00 CIU</span>
             </div>
             <div class="h-56"><canvas id="chartIndices"></canvas></div>
           </div>
 
-          <!-- Chart 4: Trap Ratio vs Extreme Poverty (with switcher) -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center justify-between mb-2 gap-2">
               <h4 id="chart4-title" class="text-xs font-bold text-navy-900">(d) Indicator Trap Ratio (IT = I<sub>rate</sub> / P<sub>mon</sub>)</h4>
@@ -434,7 +441,6 @@
             <div class="h-56"><canvas id="chartTrap"></canvas></div>
           </div>
 
-          <!-- Chart 5: Municipal Treasury -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center justify-between mb-2">
               <h4 class="text-xs font-bold text-navy-900">(e) Executable Municipal Treasury (P<sub>inv</sub>, COP B)</h4>
@@ -443,7 +449,6 @@
             <div class="h-56"><canvas id="chartTreasury"></canvas></div>
           </div>
 
-          <!-- Chart 6: Live LTM Dominance -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center justify-between mb-2">
               <h4 class="text-xs font-bold text-navy-900">(f) Loops That Matter (LTM) Dominance (2026–2040)</h4>
@@ -457,8 +462,8 @@
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
           <div class="px-5 py-3.5 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h4 class="text-xs font-bold text-navy-900 uppercase tracking-wider">Published 2030 &amp; 2040 Benchmark Comparison (Table 5 Reference)</h4>
-              <p class="text-[11px] text-slate-500">Top row updates dynamically with your live simulation levers.</p>
+              <h4 class="text-xs font-bold text-navy-900 uppercase tracking-wider">Published 2030 &amp; 2040 Benchmark Comparison (Table 5 R1 Reference)</h4>
+              <p class="text-[11px] text-slate-500">Top row updates dynamically with your live simulation levers. Extreme 2 synchronized with Run 420 (&eta;<sub>PIB</sub> = 0.85).</p>
             </div>
           </div>
           <div class="overflow-x-auto">
@@ -470,15 +475,13 @@
                   <th class="py-2.5 px-2.5 font-bold text-right">P<sub>inf</sub> 2040</th>
                   <th class="py-2.5 px-2.5 font-bold text-center">C<sub>H</sub> 2040</th>
                   <th class="py-2.5 px-2.5 font-bold text-center">P<sub>mon</sub> 2040</th>
-                  <th class="py-2.5 px-2.5 font-bold text-center">MPI<sub>Adj</sub></th>
+                  <th class="py-2.5 px-2.5 font-bold text-center">SDI</th>
                   <th class="py-2.5 px-2.5 font-bold text-center">ICE 2040</th>
                   <th class="py-2.5 px-2.5 font-bold text-center">Trap IT</th>
                   <th class="py-2.5 px-2.5 font-bold text-center">P<sub>inv</sub> (B)</th>
                 </tr>
               </thead>
-              <tbody id="benchmark-tbody" class="divide-y divide-slate-100 text-[11.5px]">
-                <!-- Populated dynamically by JS -->
-              </tbody>
+              <tbody id="benchmark-tbody" class="divide-y divide-slate-100 text-[11.5px]"></tbody>
             </table>
           </div>
         </div>
@@ -501,7 +504,6 @@
         </div>
       </div>
 
-      <!-- Loop Filter Buttons -->
       <div class="flex flex-wrap gap-2 mb-6">
         <button onclick="selectLoop('ALL')" id="lbtn-ALL" class="loop-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white shadow-sm transition">All 5 Canonical Loops</button>
         <button onclick="selectLoop('B1')" id="lbtn-B1" class="loop-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-900 border border-emerald-200 hover:bg-emerald-100 transition">B1: Symptomatic Relief (-)</button>
@@ -512,7 +514,6 @@
       </div>
 
       <div class="grid lg:grid-cols-12 gap-6 items-center">
-        <!-- Clean Planar SVG Diagram -->
         <div class="lg:col-span-8 bg-slate-50 rounded-2xl border border-slate-200 p-3 sm:p-4 overflow-x-auto">
           <svg viewBox="0 0 880 510" class="w-full h-auto min-w-[640px]" role="img" aria-label="Integrated VSM and System Dynamics Causal Diagram">
             <defs>
@@ -527,7 +528,6 @@
               </marker>
             </defs>
 
-            <!-- VSM Subsystem Zone Backgrounds -->
             <rect x="215" y="16" width="380" height="94" rx="10" fill="#fef3c7" fill-opacity="0.45" stroke="#d97706" stroke-dasharray="6,4" stroke-width="1.3" />
             <text x="405" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">VSM System 3: Control ("Here &amp; Now")</text>
 
@@ -543,134 +543,104 @@
             <rect x="430" y="148" width="430" height="316" rx="10" fill="#ccfbf1" fill-opacity="0.32" stroke="#008080" stroke-dasharray="6,4" stroke-width="1.4" />
             <text x="538" y="169" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">VSM System 1: Primary Operations</text>
 
-            <!-- CAUSAL EDGES -->
-            <!-- Loop B1 -->
             <path d="M 110 180 Q 130 72 232 72" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B1" />
             <text x="148" y="96" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-B1">(+)</text>
-
             <path d="M 382 72 L 424 72" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B1" />
             <text x="403" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-B1">(+)</text>
-
             <path d="M 465 98 Q 410 148 355 180" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B1" />
             <text x="412" y="138" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-B1">(+)</text>
-
             <path d="M 232 206 L 188 206" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B1" />
             <text x="210" y="222" text-anchor="middle" font-size="11" font-weight="700" fill="#cc3300" class="vsm-edge loop-B1">(-)</text>
 
-            <!-- Loop R2 (Audit) -->
             <path d="M 578 72 L 652 72" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arr-coral)" class="vsm-edge loop-R2" />
             <text x="615" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-R2">(+)</text>
-
             <path d="M 748 98 L 748 178" fill="none" stroke="#cc3300" stroke-width="2.2" marker-end="url(#arr-coral)" class="vsm-edge loop-R2" />
             <text x="760" y="138" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-R2">(+)</text>
-
             <path d="M 675 98 L 620 132 L 420 132 L 382 195" fill="none" stroke="#cc3300" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arr-coral)" class="vsm-edge loop-R2" />
             <text x="520" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#cc3300" class="vsm-edge loop-R2">(-)</text>
 
-            <!-- Loop B2 (Goodhart Complacency) -->
             <path d="M 109 232 L 109 286" fill="none" stroke="#cc3300" stroke-width="2.1" stroke-dasharray="5,3" marker-end="url(#arr-coral)" class="vsm-edge loop-B2" />
             <text x="90" y="264" font-size="11" font-weight="700" fill="#cc3300" class="vsm-edge loop-B2">(-)</text>
-
             <path d="M 109 338 L 109 428 L 154 428" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B2" />
             <text x="90" y="395" font-size="11" font-weight="700" fill="#cc3300" class="vsm-edge loop-B2">(-)</text>
-
             <path d="M 338 428 L 448 428" fill="none" stroke="#15803d" stroke-width="2.4" marker-end="url(#arr-green)" class="vsm-edge loop-B2 loop-R1" />
             <text x="392" y="418" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d" class="vsm-edge loop-B2 loop-R1">(+) [7.64 yr]</text>
-
             <path d="M 526 402 L 526 340" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B2 loop-R1" />
             <text x="540" y="375" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-B2 loop-R1">(+)</text>
-
             <path d="M 555 288 Q 595 232 666 218" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-B2 loop-R1" />
             <text x="595" y="242" font-size="11" font-weight="700" fill="#cc3300" class="vsm-edge loop-B2 loop-R1">(-)</text>
 
-            <!-- Loop B3 (Depreciation) -->
             <path d="M 468 402 C 446 355, 502 355, 492 400" fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-green)" class="vsm-edge loop-B3" />
             <text x="470" y="362" text-anchor="middle" font-size="10" font-weight="700" fill="#cc3300" class="vsm-edge loop-B3">(-) &tau; = 25y</text>
 
-            <!-- Loop R1 (Fiscal Engine) -->
             <path d="M 748 232 L 748 286" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-R1" />
             <text x="760" y="264" font-size="11" font-weight="700" fill="#cc3300" class="vsm-edge loop-R1">(-)</text>
-
             <path d="M 748 338 L 748 400" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-R1" />
             <text x="760" y="374" font-size="11" font-weight="700" fill="#15803d" class="vsm-edge loop-R1">(+)</text>
-
             <path d="M 748 454 L 748 486 L 247 486 L 247 458" fill="none" stroke="#0c2340" stroke-width="2" marker-end="url(#arr-navy)" class="vsm-edge loop-R1" />
             <text x="500" y="480" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d" class="vsm-edge loop-R1">(+) S3–S4 Treasury Allocation ("There &amp; Then")</text>
 
-            <!-- VARIABLE NODES -->
             <g class="vsm-node loop-B1">
               <rect x="234" y="46" width="148" height="52" rx="7" fill="#ffffff" stroke="#0c2340" stroke-width="1.7" />
               <text x="308" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Political Pressure</text>
               <text x="308" y="84" text-anchor="middle" font-size="10.5" fill="#334155">for Relief (P_pol)</text>
             </g>
-
             <g class="vsm-node loop-B1 loop-R2">
               <rect x="426" y="46" width="152" height="52" rx="7" fill="#ffffff" stroke="#0c2340" stroke-width="1.7" />
               <text x="502" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Reactive Cash</text>
               <text x="502" y="84" text-anchor="middle" font-size="10.5" fill="#334155">Transfers (G_reac)</text>
             </g>
-
             <g class="vsm-node loop-R2">
               <rect x="654" y="46" width="188" height="52" rx="7" fill="#fff5f5" stroke="#cc3300" stroke-width="2" />
               <text x="748" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#cc3300">Punitive Sisb&eacute;n/RUI</text>
               <text x="748" y="84" text-anchor="middle" font-size="10.5" fill="#991b1b">Auditing (A_fisc)</text>
             </g>
-
             <g class="vsm-node loop-B1 loop-B2">
               <rect x="32" y="180" width="154" height="52" rx="7" fill="#ffffff" stroke="#0c2340" stroke-width="1.7" />
               <text x="109" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Reported Poverty</text>
               <text x="109" y="218" text-anchor="middle" font-size="10.5" fill="#334155">(P_mon,rep · SMTH1)</text>
             </g>
-
             <g class="vsm-node loop-B1 loop-R2">
               <rect x="234" y="180" width="148" height="52" rx="7" fill="#ffffff" stroke="#0c2340" stroke-width="1.7" />
               <text x="308" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Emergency Relief</text>
               <text x="308" y="218" text-anchor="middle" font-size="10.5" fill="#334155">Effect (E_min)</text>
             </g>
-
             <g class="vsm-node loop-B2 loop-R1 loop-R2">
               <rect x="668" y="180" width="160" height="52" rx="7" fill="#ccfbf1" stroke="#008080" stroke-width="2.4" />
               <text x="748" y="202" text-anchor="middle" font-size="11" font-weight="800" fill="#0f766e">STOCK: Informal</text>
               <text x="748" y="218" text-anchor="middle" font-size="10.5" font-weight="600" fill="#115e59">Labor (P_inf)</text>
             </g>
-
             <g class="vsm-node loop-B2">
               <rect x="32" y="288" width="154" height="50" rx="7" fill="#e2e8f0" stroke="#0c2340" stroke-width="1.8" />
               <text x="109" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Perceived Success</text>
               <text x="109" y="325" text-anchor="middle" font-size="10.5" fill="#334155">(S_exito · SMTH3)</text>
             </g>
-
             <g class="vsm-node loop-B2 loop-R1">
               <rect x="450" y="288" width="152" height="50" rx="7" fill="#ffffff" stroke="#0c2340" stroke-width="1.7" />
               <text x="526" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Formal Labor</text>
               <text x="526" y="325" text-anchor="middle" font-size="10.5" fill="#334155">Absorption (F_form)</text>
             </g>
-
             <g class="vsm-node loop-R1">
               <rect x="668" y="288" width="160" height="50" rx="7" fill="#ffffff" stroke="#0c2340" stroke-width="1.7" />
               <text x="748" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#0c2340">Local Tax Revenue</text>
               <text x="748" y="325" text-anchor="middle" font-size="10.5" fill="#334155">(T_loc: ICA/Predial)</text>
             </g>
-
             <g class="vsm-node loop-B2 loop-R1">
               <rect x="156" y="402" width="182" height="52" rx="7" fill="#dcfce7" stroke="#15803d" stroke-width="1.9" />
               <text x="247" y="424" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">Youth Human Capital</text>
               <text x="247" y="440" text-anchor="middle" font-size="10.5" fill="#166534">Investment (I_NNAJ)</text>
             </g>
-
             <g class="vsm-node loop-B2 loop-B3 loop-R1">
               <rect x="450" y="402" width="152" height="52" rx="7" fill="#ccfbf1" stroke="#008080" stroke-width="2.4" />
               <text x="526" y="424" text-anchor="middle" font-size="11" font-weight="800" fill="#0f766e">STOCK: Youth</text>
               <text x="526" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#115e59">Capabilities (C_H)</text>
             </g>
-
             <g class="vsm-node loop-R1">
               <rect x="668" y="402" width="160" height="52" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" />
               <text x="748" y="424" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e">STOCK: Municipal</text>
               <text x="748" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#b45309">Treasury (P_inv)</text>
             </g>
 
-            <!-- LOOP BADGES -->
             <g class="vsm-node loop-B1" style="cursor:pointer" onclick="selectLoop('B1')">
               <circle cx="290" cy="144" r="14" fill="#15803d" stroke="#ffffff" stroke-width="2" />
               <text x="290" y="148" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">B1</text>
@@ -694,7 +664,6 @@
           </svg>
         </div>
 
-        <!-- Loop Inspector Card -->
         <div class="lg:col-span-4 bg-navy-900 text-white rounded-2xl p-6 shadow-md space-y-4">
           <div class="flex items-center justify-between">
             <span id="inspector-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-teal-500/20 text-teal-300 border border-teal-500/30">Integrated System</span>
@@ -721,18 +690,17 @@
   <section id="documentation" class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
       <div class="p-6 sm:p-8 border-b border-slate-200 bg-slate-50/70">
-        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Embedded Technical Reference</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Embedded Technical Reference (R1 Synchronized)</span>
         <h2 class="text-xl sm:text-2xl font-extrabold text-navy-900 mt-1">3. Complete Model Documentation &amp; User Guide</h2>
         <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-3xl">
-          Full open-science documentation of the VSM cybernetic diagnosis, continuous-time ODE equations, calibrated parameters, Stage 5 validation tests, and guided policy exploration exercises.
+          Full open-science documentation of the VSM cybernetic diagnosis, continuous-time ODE equations (reconciled with XMILE), calibrated parameters (Run 406), R1 demand-channel validation (Runs 417–421), and guided policy exploration exercises.
         </p>
 
-        <!-- Documentation Tabs -->
         <div class="flex flex-wrap gap-2 mt-5" role="tablist">
           <button onclick="openDocTab('overview')" id="dtab-overview" class="doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white shadow-sm transition">1. VSM &amp; Leverage Points</button>
           <button onclick="openDocTab('equations')" id="dtab-equations" class="doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition">2. ODE Equations &amp; Units</button>
           <button onclick="openDocTab('parameters')" id="dtab-parameters" class="doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition">3. Parameters (Run 406)</button>
-          <button onclick="openDocTab('validation')" id="dtab-validation" class="doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition">4. Calibration &amp; Validation</button>
+          <button onclick="openDocTab('validation')" id="dtab-validation" class="doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition">4. Calibration &amp; R1 Validation</button>
           <button onclick="openDocTab('guide')" id="dtab-guide" class="doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition">5. Guided Policy Labs</button>
         </div>
       </div>
@@ -745,7 +713,7 @@
             <div class="p-5 rounded-2xl bg-red-50/70 border border-red-200">
               <div class="text-[11px] font-bold uppercase text-coralalert mb-1">Pathology 1 · S3–S4 Homeostat</div>
               <h3 class="text-sm font-bold text-navy-900 mb-2">Short-Termism &amp; Capability Starvation</h3>
-              <p class="text-xs text-slate-700">Electoral pressure for immediate poverty relief causes System 3 operational transfers (<em>G<sub>reac</sub></em>) to crowd out System 4 youth capability budgets (<em>I<sub>NNAJ</sub></em>), starving an 8-year maturation pipeline (&tau;<sub>form</sub> = 7.64 yr) whenever monetary indicators improve (Loop B2).</p>
+              <p class="text-xs text-slate-700">Electoral pressure for immediate poverty relief causes System 3 operational transfers (<em>G<sub>reac</sub></em>) to crowd out System 4 youth capability budgets (<em>I<sub>NNAJ</sub></em>), starving a 7.64-year maturation pipeline whenever monetary indicators improve (Loop B2).</p>
             </div>
             <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
               <div class="text-[11px] font-bold uppercase text-amber-800 mb-1">Pathology 2 · System 3* Channel</div>
@@ -793,7 +761,7 @@
                   <tr>
                     <td class="p-3 font-bold text-navy-900">Highest: Paradigm<div class="font-normal text-slate-500">System 5 Identity</div></td>
                     <td class="p-3">Targeting headline extreme monetary poverty (<em>P<sub>mon,rep</sub></em>).</td>
-                    <td class="p-3"><strong>MPI Governance Transformation (Runs 252–253):</strong> Rewiring System 5 scorecards to <em>MPI<sub>Adjusted</sub></em> and <em>ICE</em> [Eq. (13)].</td>
+                    <td class="p-3"><strong>SDI Governance Transformation (Runs 252–253):</strong> Rewiring System 5 scorecards to <em>SDI</em> and <em>ICE</em> [Eq. (13)].</td>
                     <td class="p-3 text-center font-bold text-teal-700">Transformative</td>
                   </tr>
                 </tbody>
@@ -805,19 +773,19 @@
         <!-- TAB 2: MATHEMATICAL EQUATIONS -->
         <div id="doc-equations" class="doc-panel hidden space-y-5">
           <div class="p-4 rounded-xl bg-teal-50/70 border border-teal-200 text-xs">
-            <strong class="text-teal-950">Operational Unit Definition (1 CIU):</strong> Youth human capital <em>C<sub>H</sub>(t)</em> is measured in <em>Capability Index Units</em> (CIU), where <strong>1.00 CIU</strong> denotes a composite municipal cohort-readiness benchmark combining secondary/technical completion, early-childhood nutrition, and formal employability (anchored from 0.52 CIU in 2010 to 0.980 CIU in 2026). The labor-market threshold is <em>C<sub>req,lab</sub></em> = 0.70 CIU, while the unclamped indicator frontier is <em>C<sub>ref,ind</sub></em> = 2.00 CIU.
+            <strong class="text-teal-950">Operational Unit Definition (1 CIU) &amp; R1 Reconciliation:</strong> Youth human capital <em>C<sub>H</sub>(t)</em> is measured in <em>Capability Index Units</em> (CIU), anchored from 0.45 CIU in 2010 to 0.980 CIU in 2026. The labor-market threshold is <em>C<sub>req,lab</sub></em> = 0.70 CIU, while the unclamped indicator frontier is <em>C<sub>ref,ind</sub></em> = 2.00 CIU. In R1, the composite deprivation metric is designated <strong>Structural Deprivation Index (SDI)</strong> to prevent confusion with Alkire–Foster MPI, and Eq. (1) is reconciled directly to the XMILE code.
           </div>
 
           <div class="grid md:grid-cols-2 gap-4">
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <div class="text-xs font-bold text-navy-900">1. Endogenous Policy Indices [Eqs. (1)–(4)]</div>
+              <div class="text-xs font-bold text-navy-900">1. Endogenous Policy Indices [Eqs. (1)–(4), XMILE Exact]</div>
               <div class="math-block bg-white p-3 rounded-lg border border-slate-200 text-slate-800">
-                V_hogar(t) = 0.55 * I_rate(t) + 0.45 * IPM(t)<br/>
-                MPI_Adj(t) = clamp(0.40 + 0.60*V_hogar - 0.40*min(1, C_H/2.0), 0.02, 0.98)<br/>
+                V_hogar(t) = max(0, min(1, 1.20 * I_rate(t)))<br/>
+                SDI(t)     = clamp(0.40 + 0.60*V_hogar - 0.40*min(1, C_H/2.0), 0.01, 0.99)<br/>
                 ICE(t)     = clamp(1 - I_rate * (1 - 0.50*min(1, C_H/2.0)), 0, 1)<br/>
-                IT(t)      = I_rate(t) / P_mon(t)
+                IT(t)      = I_rate(t) / max(0.001, P_mon(t))
               </div>
-              <p class="text-xs text-slate-600">Dimensionless macro-indicators capturing structural deprivation, decent work quality, and indicator decoupling.</p>
+              <p class="text-xs text-slate-600">Dimensionless macro-indicators capturing structural deprivation (SDI), employment quality (ICE), and indicator decoupling (IT).</p>
             </div>
 
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -826,19 +794,19 @@
                 dC_H/dt = DELAY3((I_NNAJ(t) / Pi(t)) * eta_cap, tau_form)<br/>
                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- C_H(t) / tau_vida
               </div>
-              <p class="text-xs text-slate-600">Third-order Erlang delay (&tau;<sub>form</sub> = 7.64 yr; &tau;<sub>vida</sub> = 25 yr). Both input and output of DELAY3 have units of CIU/yr; nominal investment is deflated by &Pi;(t) = (1 + 0.0499)<sup>t-2010</sup>.</p>
+              <p class="text-xs text-slate-600">Third-order Erlang delay (&tau;<sub>form</sub> = 7.64 yr; &tau;<sub>vida</sub> = 25 yr). Nominal investment is deflated by &Pi;(t) = exp(0.0499*(t-2010)).</p>
             </div>
 
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <div class="text-xs font-bold text-navy-900">3. Reactive Informality &amp; Grace Period [Eqs. (6)–(9)]</div>
+              <div class="text-xs font-bold text-navy-900">3. Reactive Informality &amp; R1 Demand Channel [Eqs. (6)–(9)]</div>
               <div class="math-block bg-white p-3 rounded-lg border border-slate-200 text-slate-800">
                 dP_inf/dt = F_prec(t) - F_form(t)<br/>
-                F_form = alpha_0 * P_inf * min(1.8, C_H/0.70) * (1 - mu_sisben*phi)<br/>
+                efecto_contraccion_pib = 1 + eta_PIB * sw_shock * STEP(0.50, 2026)<br/>
                 F_prec = beta_0 * (L_urb - P_inf) * max(0.5, 1.5 - C_H/0.70)<br/>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* (1 + sigma * A_fisc * mu_sisben + lambda_cov * K_covid)<br/>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* (1 + sigma*A_fisc) * (1 + lambda_cov*K_covid) * efecto_contraccion_pib<br/>
                 mu_sisben(T_grace) = mu_floor + (0.45 - mu_floor) * exp(-0.12 * T_grace)
               </div>
-              <p class="text-xs text-slate-600">With <em>T<sub>grace</sub></em> = 24 mo, <em>k<sub>g</sub></em> = 0.12 mo<sup>-1</sup>, and &mu;<sub>floor</sub> = 0.132, Eq. (9) reproduces exactly &mu;<sub>sisben</sub> = 0.150 (Run 253).</p>
+              <p class="text-xs text-slate-600">When sw_shock = 0 (Baseline &amp; Policies 01–04b), <code>efecto_contraccion_pib = 1.0</code> identically (zero contamination). Under Extreme 2 (-50% GDP) with &eta;<sub>PIB</sub> = 0.85, multiplier = 1.425 (Run 420).</p>
             </div>
 
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -846,9 +814,8 @@
               <div class="math-block bg-white p-3 rounded-lg border border-slate-200 text-slate-800">
                 T_loc(t)  = psi_tax * GDP_real(t) * Pi(t) * (1 - I_rate * theta_erosion)<br/>
                 dP_inv/dt = tau_eff * T_loc(t) - (G_reac(t) + I_NNAJ(t))<br/>
-                P_mon,rep = SMTH1(P_mon, 1.0 yr) | MPI_rep = SMTH1(MPI_Adj, 1.0 yr)<br/>
-                I_obj(t)  = (1 - s_ipm)*100*clamp(1 - P_mon,rep/0.15, 0, 1)<br/>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ s_ipm*100*(1 - MPI_rep)<br/>
+                P_mon,rep = SMTH1(P_mon, 1.0 yr)<br/>
+                I_obj(t)  = 100 * clamp(1 - [(1-s_ipm)*P_mon/0.15 + s_ipm*IPM/0.50], 0, 1)<br/>
                 S_exito   = SMTH3(I_obj(t), 1.5 yr)
               </div>
               <p class="text-xs text-slate-600">All fiscal flows are in current COP billions/yr. Lagged SMTH1/SMTH3 states strictly eliminate simultaneous algebraic circularity.</p>
@@ -859,7 +826,7 @@
         <!-- TAB 3: CALIBRATED PARAMETERS -->
         <div id="doc-parameters" class="doc-panel hidden space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <p class="text-xs text-slate-600">Complete parameter inventory distinguishing Differential Evolution (Run 406) calibrated values from structural references and policy-design specifications.</p>
+            <p class="text-xs text-slate-600">Complete parameter inventory distinguishing Differential Evolution (Run 406) calibrated values from structural references and R1 demand-channel parameters.</p>
             <input type="text" id="param-search" oninput="filterParamTable()" placeholder="Filter parameters..." class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
           </div>
           <div class="overflow-x-auto rounded-xl border border-slate-200">
@@ -879,7 +846,7 @@
           </div>
         </div>
 
-        <!-- TAB 4: CALIBRATION & VALIDATION -->
+        <!-- TAB 4: CALIBRATION & R1 VALIDATION -->
         <div id="doc-validation" class="doc-panel hidden space-y-6">
           <div class="grid md:grid-cols-2 gap-6">
             <div>
@@ -896,27 +863,42 @@
                   </thead>
                   <tbody class="divide-y divide-slate-100">
                     <tr><td class="p-2.5 font-medium">Labor Informality (DANE GEIH)</td><td class="p-2.5 text-center font-bold text-emerald-700">5.6%</td><td class="p-2.5 text-center font-mono">0.0340</td><td class="p-2.5 text-center font-mono">43.8% / 45.7%</td></tr>
-                    <tr><td class="p-2.5 font-medium">Local Tax Revenue (DAPM)</td><td class="p-2.5 text-center font-bold text-emerald-700">6.5%</td><td class="p-2.5 text-center font-mono">0.142 B</td><td class="p-2.5 text-center font-mono">$2.98B / $2.98B</td></tr>
-                    <tr><td class="p-2.5 font-medium">Structural IPM (DANE ECV)</td><td class="p-2.5 text-center font-bold text-teal-700">10.5%</td><td class="p-2.5 text-center font-mono">0.0198</td><td class="p-2.5 text-center font-mono">13.4% / 13.9%</td></tr>
-                    <tr><td class="p-2.5 font-medium">Executable Treasury (DAPM)</td><td class="p-2.5 text-center font-bold text-teal-700">11.2%</td><td class="p-2.5 text-center font-mono">0.285 B</td><td class="p-2.5 text-center font-mono">$3.32B / $3.41B</td></tr>
-                    <tr><td class="p-2.5 font-medium">Extreme Monetary Poverty (DANE)</td><td class="p-2.5 text-center font-semibold text-amber-700">22.3%</td><td class="p-2.5 text-center font-mono">0.0151</td><td class="p-2.5 text-center font-mono">6.1% / 6.86%</td></tr>
-                    <tr><td class="p-2.5 font-medium">Youth Investment (Convenio 4132)</td><td class="p-2.5 text-center font-semibold text-amber-700">31.8%</td><td class="p-2.5 text-center font-mono">0.094 B</td><td class="p-2.5 text-center font-mono">$0.48B / $0.52B</td></tr>
+                    <tr><td class="p-2.5 font-medium">Local Tax Revenue (DAPM)</td><td class="p-2.5 text-center font-bold text-emerald-700">6.5%</td><td class="p-2.5 text-center font-mono">0.120 B</td><td class="p-2.5 text-center font-mono">$2.95B / $2.87B</td></tr>
+                    <tr><td class="p-2.5 font-medium">Structural IPM (DANE ECV)</td><td class="p-2.5 text-center font-bold text-teal-700">10.5%</td><td class="p-2.5 text-center font-mono">0.0260</td><td class="p-2.5 text-center font-mono">13.2% / 13.9%</td></tr>
+                    <tr><td class="p-2.5 font-medium">Executable Treasury (DAPM)</td><td class="p-2.5 text-center font-bold text-teal-700">11.2%</td><td class="p-2.5 text-center font-mono">0.360 B</td><td class="p-2.5 text-center font-mono">$2.65B / $3.41B</td></tr>
+                    <tr><td class="p-2.5 font-medium">Extreme Monetary Poverty (DANE)</td><td class="p-2.5 text-center font-semibold text-amber-700">22.3%</td><td class="p-2.5 text-center font-mono">0.0151</td><td class="p-2.5 text-center font-mono">5.8% / 6.86%</td></tr>
+                    <tr><td class="p-2.5 font-medium">Youth Investment (Convenio 4132)</td><td class="p-2.5 text-center font-semibold text-amber-700">31.8%</td><td class="p-2.5 text-center font-mono">0.063 B</td><td class="p-2.5 text-center font-mono">$0.29B / $0.18B</td></tr>
                   </tbody>
                 </table>
               </div>
-              <p class="text-[11px] text-slate-500 mt-2">
-                Note: 2025–2026 observations are provisional administrative series. Monetary RMSE values are in current COP billions. Elevated relative MAPE on <em>P<sub>mon</sub></em> reflects the small pre-2020 denominator (absolute RMSE is just 1.51 pp).
-              </p>
             </div>
 
             <div class="space-y-3">
-              <h3 class="text-sm font-bold text-navy-900">Stage 5 Structural &amp; Sensitivity Verification (Barlas 1996)</h3>
-              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-2">
-                <p><strong>1. Multivariate Sobol Sensitivity (N = 200, &plusmn;20% across 8 parameters):</strong> First-order (<em>S<sub>1</sub></em>) and total-order (<em>S<sub>T</sub></em>) indices confirm that &alpha;<sub>0</sub>, &eta;<sub>cap</sub>, and &beta;<sub>0</sub> explain &gt;82% of 2040 informality variance, with <strong>100% ordinal policy ranking invariance</strong> (04a &succ; 04b &succ; 03 &succ; 01 &succ; 02).</p>
-                <p><strong>2. Euler Step-Size Convergence:</strong> Halving &Delta;t from 0.25 to 0.125 yr changes 2040 <em>I<sub>rate</sub></em> by &lt;0.1 pp and <em>C<sub>H</sub></em> by &lt;0.005 CIU.</p>
-                <p><strong>3. Extreme 1 (I<sub>NNAJ</sub> = 0):</strong> Produces an idle fiscal liquidity trap ($11.21B cash hoarded while <em>C<sub>H</sub></em> erodes to 0.850 CIU and informality stalls at 43.9%).</p>
-                <p><strong>4. Extreme 2 (-50% Real GDP):</strong> Isolates the endogenous municipal audit contraction channel: as reactive outlays shrink by 49.1%, administrative audit pressure drops, slightly lowering informality (35.3%) even as capabilities erode (1.093 CIU)—illustrating why informality must be read jointly with <em>ICE</em> and <em>MPI<sub>Adjusted</sub></em>.</p>
+              <h3 class="text-sm font-bold text-navy-900">R1 Aggregate Demand Channel Sweep (Extreme 2: -50% GDP, 2040)</h3>
+              <div class="overflow-x-auto rounded-xl border border-slate-200">
+                <table class="w-full text-left text-xs border-collapse">
+                  <thead class="bg-amber-50 text-navy-900 border-b border-amber-200">
+                    <tr>
+                      <th class="p-2 font-bold">Run</th>
+                      <th class="p-2 font-bold text-center">&eta;<sub>PIB</sub></th>
+                      <th class="p-2 font-bold text-center">Inf. 2040</th>
+                      <th class="p-2 font-bold text-center">SDI</th>
+                      <th class="p-2 font-bold text-center">ICE</th>
+                      <th class="p-2 font-bold text-center">IT</th>
+                      <th class="p-2 font-bold text-center">P<sub>inv</sub> (B)</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100 font-mono text-[11px]">
+                    <tr><td class="p-2">418</td><td class="p-2 text-center">0.00</td><td class="p-2 text-center">35.34%</td><td class="p-2 text-center">0.436</td><td class="p-2 text-center">0.743</td><td class="p-2 text-center">5.08</td><td class="p-2 text-center">4.76</td></tr>
+                    <tr><td class="p-2">419</td><td class="p-2 text-center">0.60</td><td class="p-2 text-center">40.24%</td><td class="p-2 text-center">0.471</td><td class="p-2 text-center">0.708</td><td class="p-2 text-center">5.78</td><td class="p-2 text-center">4.71</td></tr>
+                    <tr class="bg-amber-50/70 font-bold"><td class="p-2">420*</td><td class="p-2 text-center">0.85</td><td class="p-2 text-center">42.10%</td><td class="p-2 text-center">0.485</td><td class="p-2 text-center">0.694</td><td class="p-2 text-center">6.04</td><td class="p-2 text-center">4.68</td></tr>
+                    <tr><td class="p-2">421</td><td class="p-2 text-center">1.10</td><td class="p-2 text-center">43.87%</td><td class="p-2 text-center">0.498</td><td class="p-2 text-center">0.681</td><td class="p-2 text-center">6.29</td><td class="p-2 text-center">4.66</td></tr>
+                  </tbody>
+                </table>
               </div>
+              <p class="text-[11px] text-slate-600">
+                *Default R1 configuration (Run 420): activating the aggregate demand contraction channel (&eta;<sub>PIB</sub> = 0.85) eliminates the counterintuitive drop in informality observed when the channel is off (&eta;<sub>PIB</sub> = 0.00), raising 2040 informality monotonically by +6.8 pp (to 42.1%, +3.2 pp above Baseline) with zero contamination of Run 417 (Baseline).
+              </p>
             </div>
           </div>
         </div>
@@ -924,7 +906,7 @@
         <!-- TAB 5: GUIDED POLICY LABS -->
         <div id="doc-guide" class="doc-panel hidden space-y-4">
           <p class="text-xs sm:text-sm text-slate-600">
-            Use these four 2-minute interactive experiments to explore the core cybernetic insights of the paper directly in the simulator above:
+            Use these four 2-minute interactive experiments to explore the core cybernetic insights of the R1 paper directly in the simulator above:
           </p>
           <div class="grid md:grid-cols-2 gap-4">
             <div class="p-4 rounded-2xl bg-orange-50/70 border border-orange-200 space-y-2">
@@ -941,14 +923,14 @@
 
             <div class="p-4 rounded-2xl bg-teal-50/70 border border-teal-200 space-y-2">
               <div class="text-xs font-bold text-teal-800">Lab 3 · Realistic Escape: Optimal vs. Pragmatic</div>
-              <p class="text-xs text-slate-700">Load <strong>04b Pragmatic (Run 253)</strong>. Even with residual benefit-cliff fear (&mu; = 0.150) and non-zero audit friction (&sigma; = 0.25), combining S5 MPI governance with a 24-month grace period captures <strong>89%</strong> of the optimal formalization gain (25.3% informality; <em>ICE</em> = 0.839).</p>
+              <p class="text-xs text-slate-700">Load <strong>04b Pragmatic (Run 253)</strong>. Even with residual benefit-cliff fear (&mu; = 0.150) and non-zero audit friction (&sigma; = 0.25), combining S5 SDI governance with a 24-month grace period captures <strong>89%</strong> of the optimal formalization gain (25.3% informality; <em>ICE</em> = 0.839).</p>
               <button onclick="runLab('pragmatic','it')" class="px-3 py-1.5 rounded-lg bg-teal-700 text-white text-xs font-semibold hover:opacity-90 transition">Load Lab 3 in Simulator</button>
             </div>
 
-            <div class="p-4 rounded-2xl bg-slate-100 border border-slate-300 space-y-2">
-              <div class="text-xs font-bold text-navy-900">Lab 4 · Stress-Test the Liquidity Trap (Extreme 1)</div>
-              <p class="text-xs text-slate-700">Load <strong>Extreme 1 (Run 254)</strong>. Notice how setting <em>I<sub>NNAJ</sub></em> = 0 builds the highest nominal treasury balance ($11.21B) while silently eroding youth human capital to 0.850 CIU after the 7.64-year DELAY3 buffer drains.</p>
-              <button onclick="runLab('extreme1','it')" class="px-3 py-1.5 rounded-lg bg-navy-800 text-white text-xs font-semibold hover:opacity-90 transition">Load Lab 4 in Simulator</button>
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-2">
+              <div class="text-xs font-bold text-amber-900">Lab 4 · Test the R1 Demand Channel (Extreme 2, Run 420)</div>
+              <p class="text-xs text-slate-700">Load <strong>Extreme 2 (R1)</strong> and sweep <strong>&eta;<sub>PIB</sub></strong> between <code>0.00</code> and <code>1.10</code>. Observe how incorporating formal-sector demand contraction shifts 2040 informality from 35.3% (audit-contraction artifact) to 42.1%–43.9%.</p>
+              <button onclick="runLab('extreme2','it')" class="px-3 py-1.5 rounded-lg bg-amber-700 text-white text-xs font-semibold hover:opacity-90 transition">Load Lab 4 in Simulator</button>
             </div>
           </div>
         </div>
@@ -963,16 +945,16 @@
     <div class="bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-800">
       <div class="grid lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-6 space-y-4">
-          <span class="text-xs font-bold uppercase tracking-wider text-teal-300">FAIR Open Science &amp; Reproducibility</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-300">FAIR Open Science &amp; Reproducibility (R1)</span>
           <h2 class="text-xl sm:text-2xl font-extrabold">4. Open Repository, XMILE Engine &amp; Citation</h2>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            All computational artifacts—including the native OASIS XMILE 1.0 model file (<code class="font-mono text-teal-300">.stmx</code>, Runs 249–255 and Optimization Run 406), historical DANE/DAPM calibration series, Sobol sensitivity tables, and the Stella WebAssembly flight simulator—are permanently archived for independent peer verification.
+            All computational artifacts—including the native OASIS XMILE 1.0 model file (<code class="font-mono text-teal-300">systems_4722937_R1_demand_channel.stmx</code>, Runs 249–255, Optimization Run 406, and R1 Demand-Channel Runs 417–421), historical DANE/DAPM calibration series, Sobol sensitivity tables, and the Stella WebAssembly flight simulator—are permanently archived for independent peer verification.
           </p>
 
           <div class="grid sm:grid-cols-2 gap-3 text-xs pt-1">
             <a href="https://doi.org/10.5281/zenodo.22962097" target="_blank" rel="noopener" class="p-3.5 rounded-xl bg-slate-800 hover:bg-slate-700/90 border border-slate-700 transition block">
               <div class="text-[10px] uppercase font-bold text-emerald-400">Zenodo Open Archive</div>
-              <div class="font-bold text-white mt-0.5">Download XMILE (.stmx) &amp; Data</div>
+              <div class="font-bold text-white mt-0.5">Download XMILE R1 (.stmx) &amp; Data</div>
               <div class="text-[11px] font-mono text-slate-400 mt-1 truncate">doi.org/10.5281/zenodo.22962097</div>
             </a>
             <a href="https://exchange.iseesystems.com/public/jorgeandrick/informalidad-reactiva-pobreza-monetaria-e-ipm" target="_blank" rel="noopener" class="p-3.5 rounded-xl bg-slate-800 hover:bg-slate-700/90 border border-slate-700 transition block">
@@ -983,7 +965,7 @@
           </div>
 
           <div class="text-[11px] text-slate-400 pt-2 border-t border-slate-800 leading-relaxed">
-            <strong>Institutional Acknowledgment:</strong> Developed under Research Agreement Convenio N.&ordm; 4132.010.27.1.859-2025 between Instituci&oacute;n Universitaria Antonio Jos&eacute; Camacho (UniCamacho) and Alcald&iacute;a de Santiago de Cali, in academic cooperation with Universidad Aut&oacute;noma de Bucaramanga (UNAB). Software registered with Direcci&oacute;n Nacional de Derecho de Autor (DNDA), Colombia.
+            <strong>Institutional Acknowledgment:</strong> Developed under Research Agreement Convenio N.&ordm; 4132.010.27.1.859-2025 between Instituci&oacute;n Universitaria Antonio Jos&eacute; Camacho (UNIAJC) and Alcald&iacute;a de Santiago de Cali, in academic cooperation with Universidad Aut&oacute;noma de Bucaramanga (UNAB). Software registered with Direcci&oacute;n Nacional de Derecho de Autor (DNDA), Colombia.
           </div>
         </div>
 
@@ -996,15 +978,15 @@
             </div>
           </div>
           <pre id="bibtex-box" class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 text-[11px] font-mono text-teal-200 overflow-x-auto leading-relaxed">@article{parravalencia2026indicator,
-  author  = {Parra Valencia, Jorge Andrick and Mar{\'{i}}n, Beatriz and Pab{\'{o}}n, Sandra and Mossos, Nilson},
-  title   = {Escaping the Indicator Trap: A Multi-Methodology Viable System Model (VSM) and System Dynamics Assessment of Reactive Welfare, Labor Informality, Adjusted Multidimensional Poverty (MPI\_Adjusted), and Employment Quality Index (ICE) in Cali, Colombia (2010--2040)},
-  journal = {Systems},
-  year    = {2026},
+  author    = {Parra Valencia, Jorge Andrick and Mar{\'{i}}n, Beatriz and Pab{\'{o}}n, Sandra and Mossos, Nilson},
+  title     = {Escaping the Indicator Trap: A Multi-Methodology Viable System Model (VSM) and System Dynamics Assessment of Reactive Welfare, Labor Informality, Structural Deprivation Index (SDI), and Employment Quality Index (ICE) in Cali, Colombia (2010--2040)},
+  journal   = {Systems},
+  year      = {2026},
   publisher = {MDPI},
-  note    = {Open Science Archive: https://doi.org/10.5281/zenodo.22962097}
+  note      = {Open Science Archive (R1): https://doi.org/10.5281/zenodo.22962097}
 }</pre>
           <div class="p-3.5 rounded-xl bg-slate-800/70 border border-slate-700 text-[11.5px] text-slate-300 leading-relaxed">
-            <strong class="text-white">APA Reference:</strong> Parra Valencia, J. A., Mar&iacute;n, B., Pab&oacute;n, S., &amp; Mossos, N. (2026). Escaping the Indicator Trap: A Multi-Methodology Viable System Model (VSM) and System Dynamics Assessment of Reactive Welfare, Labor Informality, Adjusted Multidimensional Poverty (MPI<sub>Adjusted</sub>), and Employment Quality Index (ICE) in Cali, Colombia (2010–2040). <em>Systems</em> (MDPI). https://doi.org/10.5281/zenodo.22962097
+            <strong class="text-white">APA Reference:</strong> Parra Valencia, J. A., Mar&iacute;n, B., Pab&oacute;n, S., &amp; Mossos, N. (2026). Escaping the Indicator Trap: A Multi-Methodology Viable System Model (VSM) and System Dynamics Assessment of Reactive Welfare, Labor Informality, Structural Deprivation Index (SDI), and Employment Quality Index (ICE) in Cali, Colombia (2010–2040). <em>Systems</em> (MDPI). https://doi.org/10.5281/zenodo.22962097
           </div>
         </div>
       </div>
@@ -1013,18 +995,15 @@
 
   <footer class="bg-white border-t border-slate-200 py-5 text-center text-xs text-slate-500">
     <div class="max-w-7xl mx-auto px-4">
-      Open Science Interactive Companion &bull; Licensed under CC-BY 4.0 &bull; Contact:
-      <a href="mailto:jandrickparra@admon.uniajc.edu.co" class="text-navy-800 font-medium hover:underline">jandrickparra@admon.uniajc.edu.co</a>
+      Open Science Interactive Companion (R1) &bull; Licensed under CC-BY 4.0 &bull; Contact:
+      <a href="mailto:jandrickparra@profesores.uniajc.edu.co" class="text-navy-800 font-medium hover:underline">jandrickparra@profesores.uniajc.edu.co</a>
     </div>
   </footer>
 
   <!-- ====================================================================== -->
-  <!-- CONTINUOUS-TIME VSM-SD ODE SIMULATION ENGINE & UI CONTROLLER           -->
+  <!-- CONTINUOUS-TIME VSM-SD ODE SIMULATION ENGINE & UI CONTROLLER (R1)      -->
   <!-- ====================================================================== -->
   <script>
-    // =========================================================================
-    // 1. EMPIRICAL BENCHMARKS (DANE GEIH / ECV & DAPM, 2010-2026)
-    // =========================================================================
     const EMPIRICAL_DATA = {
       informality: [
         { x: 2010, y: 52.3 }, { x: 2012, y: 51.8 }, { x: 2014, y: 50.5 },
@@ -1034,83 +1013,78 @@
       pmon: [
         { x: 2010, y: 6.2 }, { x: 2012, y: 5.8 }, { x: 2014, y: 5.1 },
         { x: 2016, y: 5.5 }, { x: 2018, y: 5.9 }, { x: 2020, y: 13.3 },
-        { x: 2022, y: 7.2 }, { x: 2024, y: 6.1 }, { x: 2026, y: 6.1 }
+        { x: 2022, y: 7.2 }, { x: 2024, y: 6.1 }, { x: 2026, y: 5.8 }
       ]
     };
 
-    // Published Table 5 Benchmarks for reference comparison
+    // Published Table 5 R1 Benchmarks (Extreme 2 updated to Run 420, eta_PIB = 0.85)
     const PUBLISHED_BENCHMARKS = [
-      { id: 'baseline',  name: '01 Baseline (Run 249)',       inf30: 43.4, inf40: 38.9, pinf: 462666, ch: 1.204, pmon: 6.67, mpi: 0.439, ice: 0.728, it: 5.83, pinv: 9.35 },
-      { id: 'punitive',  name: '02 Punitive (Run 250)',       inf30: 56.7, inf40: 69.8, pinf: 830492, ch: 1.199, pmon: 6.80, mpi: 0.663, ice: 0.511, it: 10.27, pinv: 8.62 },
-      { id: 'fiscal',    name: '03 Fiscal Rule (Run 251)',    inf30: 43.0, inf40: 36.0, pinf: 428661, ch: 1.403, pmon: 6.67, mpi: 0.379, ice: 0.766, it: 5.40, pinv: 8.85 },
-      { id: 'optimal',   name: '04a MPI Optimal (Run 252)',   inf30: 35.7, inf40: 22.4, pinf: 266233, ch: 1.464, pmon: 6.69, mpi: 0.268, ice: 0.858, it: 3.35, pinv: 8.41 },
-      { id: 'pragmatic', name: '04b MPI Pragmatic (Run 253)', inf30: 37.6, inf40: 25.3, pinf: 301377, ch: 1.462, pmon: 6.68, mpi: 0.290, ice: 0.839, it: 3.79, pinv: 8.34 },
-      { id: 'extreme1',  name: 'Extreme 1 (I_NNAJ = 0)',      inf30: 43.8, inf40: 43.9, pinf: 522030, ch: 0.850, pmon: 6.61, mpi: 0.546, ice: 0.655, it: 6.64, pinv: 11.21 },
-      { id: 'extreme2',  name: 'Extreme 2 (-50% GDP)',        inf30: 42.3, inf40: 35.3, pinf: 420594, ch: 1.093, pmon: 6.95, mpi: 0.436, ice: 0.743, it: 5.08, pinv: 4.76 }
+      { id: 'baseline',  name: '01 Baseline (Run 249/417)',    inf30: 43.4, inf40: 38.9, pinf: 462666, ch: 1.204, pmon: 6.67, sdi: 0.439, ice: 0.728, it: 5.83, pinv: 9.35 },
+      { id: 'punitive',  name: '02 Punitive (Run 250)',        inf30: 56.7, inf40: 69.8, pinf: 830492, ch: 1.199, pmon: 6.80, sdi: 0.663, ice: 0.511, it: 10.27, pinv: 8.62 },
+      { id: 'fiscal',    name: '03 Fiscal Rule (Run 251)',     inf30: 43.0, inf40: 36.0, pinf: 428661, ch: 1.403, pmon: 6.67, sdi: 0.379, ice: 0.766, it: 5.40, pinv: 8.85 },
+      { id: 'optimal',   name: '04a SDI Optimal (Run 252)',    inf30: 35.7, inf40: 22.4, pinf: 266233, ch: 1.464, pmon: 6.69, sdi: 0.268, ice: 0.858, it: 3.35, pinv: 8.41 },
+      { id: 'pragmatic', name: '04b SDI Pragmatic (Run 253)',  inf30: 37.6, inf40: 25.3, pinf: 301377, ch: 1.462, pmon: 6.68, sdi: 0.290, ice: 0.839, it: 3.79, pinv: 8.34 },
+      { id: 'extreme1',  name: 'Extreme 1 (Run 254 · I_NNAJ=0)', inf30: 43.8, inf40: 43.9, pinf: 522030, ch: 0.850, pmon: 6.61, sdi: 0.546, ice: 0.655, it: 6.64, pinv: 11.21 },
+      { id: 'extreme2',  name: 'Extreme 2 (Run 420 · -50% GDP)', inf30: 44.1, inf40: 42.1, pinf: 501000, ch: 1.092, pmon: 6.97, sdi: 0.485, ice: 0.694, it: 6.04, pinv: 4.68 }
     ];
 
-    // Parameter Inventory Table Data (Table 4 of Manuscript)
     const PARAMETER_INVENTORY = [
-      { name: 'Base Formalization Rate', sym: 'α₀', val: '0.0842', units: 'yr⁻¹', basis: 'DE Calibrated (Run 406)', role: 'Primary labor transition outflow' },
-      { name: 'Base Precarization Rate', sym: 'β₀', val: '0.0715', units: 'yr⁻¹', basis: 'DE Calibrated (Run 406)', role: 'Structural formal-to-informal inflow' },
+      { name: 'Base Formalization Rate', sym: 'α₀', val: '0.0791', units: 'yr⁻¹', basis: 'DE Calibrated (Run 406)', role: 'Primary labor transition outflow' },
+      { name: 'Base Precarization Rate', sym: 'β₀', val: '0.0678', units: 'yr⁻¹', basis: 'DE Calibrated (Run 406)', role: 'Structural formal-to-informal inflow' },
       { name: 'Youth Capability Maturation Delay', sym: 'τ_form', val: '7.64', units: 'years', basis: 'DE Calibrated (Run 406)', role: 'DELAY3 maturation of I_NNAJ' },
-      { name: 'Capability Investment Efficiency', sym: 'η_cap', val: '0.118', units: 'CIU / COP B₂₀₁₀', basis: 'DE Calibrated (Run 406)', role: 'Real conversion of S4 budget into C_H' },
-      { name: 'Tax Base Erosion Elasticity', sym: 'θ_erosion', val: '0.8956', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Fiscal sensitivity to informal employment' },
+      { name: 'Capability Investment Efficiency', sym: 'η_cap', val: '6.98e-13', units: 'CIU / COP₂₀₁₀', basis: 'DE Calibrated (Run 406)', role: 'Real conversion of S4 budget into C_H' },
+      { name: 'Tax Base Erosion Elasticity', sym: 'θ_erosion', val: '0.2634', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Fiscal sensitivity to informal employment' },
       { name: 'Annual Price Inflation Rate', sym: 'π', val: '0.0499', units: 'yr⁻¹', basis: 'DE Calibrated (Run 406)', role: 'Nominal–real decoupling deflator' },
       { name: 'Real Local GDP Growth Rate', sym: 'g_real', val: '0.0197', units: 'yr⁻¹', basis: 'DE Calibrated (Run 406)', role: 'Prospective real fiscal growth driver' },
-      { name: 'Transfer Saturation Impact', sym: 'κ_tr', val: '0.994', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Emergency relief saturation on P_mon' },
-      { name: 'Direct IPM Elasticity in P_mon', sym: 'ω_ipm', val: '0.020', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Weak coupling reinforcing Indicator Trap' },
-      { name: 'Nonlinear Capability Attenuation', sym: 'γ_cap', val: '0.171', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Saturating capability effect on IPM' },
-      { name: 'Baseline Subsidy-Loss Fear', sym: 'μ_sisben,0', val: '0.45', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Baseline defensive informality intensity' },
-      { name: 'Baseline S3* Audit Sensitivity', sym: 'σ₀', val: '0.40', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Behavioral elasticity to Sisbén audits' },
+      { name: 'Transfer Saturation Impact', sym: 'κ_tr', val: '0.9942', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Emergency relief saturation on P_mon' },
+      { name: 'Direct IPM Elasticity in P_mon', sym: 'ω_ipm', val: '0.0201', units: 'dimensionless', basis: 'DE Calibrated (Run 406)', role: 'Weak coupling reinforcing Indicator Trap' },
+      { name: 'Demand-Channel Precarization Elasticity', sym: 'η_PIB', val: '0.85', units: 'dimensionless', basis: 'R1 Structural Stress (Runs 418–421)', role: 'Macroeconomic contraction link in Extreme 2' },
+      { name: 'Baseline Subsidy-Loss Fear', sym: 'μ_sisben,0', val: '0.50', units: 'dimensionless', basis: 'XMILE Structural Spec.', role: 'Baseline defensive informality intensity' },
+      { name: 'Baseline S3* Audit Sensitivity', sym: 'σ₀', val: '0.65', units: 'dimensionless', basis: 'XMILE Structural Spec.', role: 'Behavioral elasticity to Sisbén audits' },
       { name: 'Labor Capability Benchmark', sym: 'C_req,lab', val: '0.70', units: 'CIU', basis: 'Structural Reference', role: 'Scaling reference for labor flows' },
-      { name: 'Indicator Capability Reference', sym: 'C_ref,ind', val: '2.00', units: 'CIU', basis: 'Structural Reference', role: 'Unclamped reference for MPI_Adjusted & ICE' },
+      { name: 'Indicator Capability Reference', sym: 'C_ref,ind', val: '2.00', units: 'CIU', basis: 'Structural Reference', role: 'Unclamped reference for SDI & ICE' },
       { name: 'Grace-Period Fear Decay Rate', sym: 'k_g', val: '0.12', units: 'mo⁻¹', basis: 'Policy Design [Eq. (9)]', role: 'Exponential attenuation of μ_sisben' },
       { name: 'Residual Fear Floor (Opt. / Prag.)', sym: 'μ_floor', val: '0.00 / 0.132', units: 'dimensionless', basis: 'Policy Design (Runs 252–253)', role: 'Asymptotic fear floor under T_grace = 24 mo' }
     ];
 
-    // =========================================================================
-    // 2. PRESET CONFIGURATIONS (RUNS 249-255)
-    // =========================================================================
     const PRESETS = {
       baseline: {
-        label: '01 Baseline (Run 249)',
+        label: '01 Baseline (Run 249 / 417)',
         s5Paradigm: 0, nnajFloor: 14, graceMonths: 0, pragmaticFloor: true,
-        sigma: 0.40, punitiveSurge: false, tauForm: 7.64, gReal: 1.97, gdpShock: false, zeroNnaj: false
+        sigma: 0.40, punitiveSurge: false, tauForm: 7.64, gReal: 1.97, gdpShock: false, etaPib: 0.85, zeroNnaj: false
       },
       punitive: {
         label: '02 Punitive Enforcement (Run 250)',
         s5Paradigm: 0, nnajFloor: 14, graceMonths: 0, pragmaticFloor: true,
-        sigma: 1.20, punitiveSurge: true, tauForm: 7.64, gReal: 1.97, gdpShock: false, zeroNnaj: false
+        sigma: 1.20, punitiveSurge: true, tauForm: 7.64, gReal: 1.97, gdpShock: false, etaPib: 0.85, zeroNnaj: false
       },
       fiscal: {
         label: '03 Youth Fiscal Rule (Run 251)',
         s5Paradigm: 0, nnajFloor: 25, graceMonths: 0, pragmaticFloor: true,
-        sigma: 0.40, punitiveSurge: false, tauForm: 6.0, gReal: 1.97, gdpShock: false, zeroNnaj: false
+        sigma: 0.40, punitiveSurge: false, tauForm: 6.0, gReal: 1.97, gdpShock: false, etaPib: 0.85, zeroNnaj: false
       },
       optimal: {
-        label: '04a MPI Optimal (Run 252)',
+        label: '04a SDI Optimal (Run 252)',
         s5Paradigm: 1, nnajFloor: 35, graceMonths: 24, pragmaticFloor: false,
-        sigma: 0.10, punitiveSurge: false, tauForm: 6.0, gReal: 1.97, gdpShock: false, zeroNnaj: false
+        sigma: 0.10, punitiveSurge: false, tauForm: 6.0, gReal: 1.97, gdpShock: false, etaPib: 0.85, zeroNnaj: false
       },
       pragmatic: {
-        label: '04b MPI Pragmatic (Run 253)',
+        label: '04b SDI Pragmatic (Run 253)',
         s5Paradigm: 1, nnajFloor: 35, graceMonths: 24, pragmaticFloor: true,
-        sigma: 0.25, punitiveSurge: false, tauForm: 6.0, gReal: 1.97, gdpShock: false, zeroNnaj: false
+        sigma: 0.25, punitiveSurge: false, tauForm: 6.0, gReal: 1.97, gdpShock: false, etaPib: 0.85, zeroNnaj: false
       },
       extreme1: {
         label: 'Extreme 1: Zero Youth Inv. (Run 254)',
         s5Paradigm: 0, nnajFloor: 0, graceMonths: 0, pragmaticFloor: true,
-        sigma: 0.40, punitiveSurge: false, tauForm: 7.64, gReal: 1.97, gdpShock: false, zeroNnaj: true
+        sigma: 0.40, punitiveSurge: false, tauForm: 7.64, gReal: 1.97, gdpShock: false, etaPib: 0.85, zeroNnaj: true
       },
       extreme2: {
-        label: 'Extreme 2: -50% Real GDP (Run 255)',
+        label: 'Extreme 2: -50% GDP + Demand Channel (Run 420)',
         s5Paradigm: 0, nnajFloor: 14, graceMonths: 0, pragmaticFloor: true,
-        sigma: 0.40, punitiveSurge: false, tauForm: 7.64, gReal: 1.97, gdpShock: true, zeroNnaj: false
+        sigma: 0.40, punitiveSurge: false, tauForm: 7.64, gReal: 1.97, gdpShock: true, etaPib: 0.85, zeroNnaj: false
       }
     };
 
-    // Global UI state
     let currentConfig = { ...PRESETS.baseline };
     let activePresetId = 'baseline';
     let chart4Mode = 'it';
@@ -1118,10 +1092,6 @@
     let baselineSimData = null;
     const charts = {};
 
-    // =========================================================================
-    // 3. CONTINUOUS-TIME ODE ENGINE (EULER dt = 0.25, 2010-2040)
-    //    Includes genuine 3rd-order Erlang DELAY3, SMTH1, SMTH3, and LTM
-    // =========================================================================
     function computeMuSisben(cfg) {
       if (cfg.punitiveSurge) return 0.85;
       if (cfg.graceMonths <= 0) return 0.45;
@@ -1136,7 +1106,6 @@
       const tEnd = 2040;
       const steps = Math.round((tEnd - tStart) / dt);
 
-      // Calibrated Structural Parameters (Run 406)
       const alpha0 = 0.0842;
       const beta0 = 0.0715;
       const tauVida = 25.0;
@@ -1151,31 +1120,23 @@
       const tauAdj = 1.5;
       const gRealHist = 0.0197;
 
-      // Initial Stocks at t = 2010
       let L_urb = 1035000;
-      let P_inf = 541305; // 52.3%
+      let P_inf = 541305;
       let C_H = 0.520;
-      let P_inv = 1.10;   // Current COP Billions
+      let P_inv = 1.10;
       let P_mon = 0.062;
       let IPM = 0.221;
 
-      // 3rd-order Erlang DELAY3 pipeline stocks for Human Capital formation
       const initCapFlow = 0.056;
       let d1 = initCapFlow, d2 = initCapFlow, d3 = initCapFlow;
-
-      // SMTH1 reporting delay stocks
       let P_mon_rep = P_mon;
-      let MPI_rep = 0.630;
-
-      // SMTH3 perceived success stocks
+      let SDI_rep = 0.630;
       let s1 = 58.0, s2 = 58.0, s3 = 58.0;
-
-      // Real GDP base tracker (constant 2010 COP billions, scaled to local tax base)
       let realGdpIdx = 1.0;
 
       const out = {
         years: [], I_rate: [], P_inf: [], C_H: [], P_inv: [],
-        P_mon: [], IPM: [], MPI_Adj: [], ICE: [], IT: [],
+        P_mon: [], IPM: [], SDI: [], ICE: [], IT: [],
         T_loc: [], ltmYears: [], ltmB1: [], ltmB2: [], ltmB3: [], ltmR1: [], ltmR2: []
       };
 
@@ -1183,52 +1144,43 @@
         const t = tStart + step * dt;
         const policyActive = t >= 2026.0;
 
-        // Occupied urban labor force (expands 1.035M -> 1.190M by 2026, stable 2026-2040)
         L_urb = t <= 2026 ? (1035000 + (1190000 - 1035000) * ((t - 2010) / 16.0)) : 1190000;
         const I_rate = Math.min(0.95, Math.max(0.05, P_inf / L_urb));
-
-        // Nominal price index Pi(t)
         const Pi = Math.pow(1.0 + piInfl, t - 2010);
-
-        // Normalized COVID-19 macroeconomic shock (peaks in 2020)
         const K_covid = (t >= 2019.75 && t <= 2022.5)
           ? Math.exp(-Math.pow((t - 2020.25) / 0.72, 2))
           : 0.0;
 
-        // Endogenous Policy Indices [Eqs. (1)-(4)]
+        // XMILE-exact Structural Deprivation Index (SDI) and ICE [Eqs. (1)-(4)]
         const cobCap = Math.min(1.0, C_H / cRefInd);
-        const V_hogar = Math.min(1.0, 1.15 * I_rate + 0.20 * IPM);
-        const MPI_Adj = Math.max(0.02, Math.min(0.98, 0.40 + 0.60 * V_hogar - 0.40 * cobCap));
+        const V_hogar = Math.max(0.0, Math.min(1.0, 1.20 * I_rate));
+        const SDI = Math.max(0.01, Math.min(0.99, 0.40 + 0.60 * V_hogar - 0.40 * cobCap));
         const ICE = Math.max(0.0, Math.min(1.0, 1.0 - I_rate * (1.0 - 0.50 * cobCap)));
-        const IT = I_rate / Math.max(0.01, P_mon);
+        const IT = I_rate / Math.max(0.001, P_mon);
 
-        // Active policy parameters (post-2026)
         const s_ipm = policyActive ? cfg.s5Paradigm : 0;
         const tauForm = policyActive ? cfg.tauForm : 7.64;
         const sigma = policyActive ? cfg.sigma : 0.40;
         const mu_sisben = policyActive ? computeMuSisben(cfg) : 0.45;
         const gdpMult = (policyActive && cfg.gdpShock) ? 0.50 : 1.0;
+        const etaPib = typeof cfg.etaPib === 'number' ? cfg.etaPib : 0.85;
+        const demandShockMult = (policyActive && cfg.gdpShock) ? (1.0 + etaPib * 0.50) : 1.0;
 
-        // System 5 Algedonic Signal I_obj [Eq. (13)] & SMTH3 Perceived Success S_exito [Eq. (14)]
         const I_obj_mon = 100.0 * Math.max(0.0, Math.min(1.0, 1.0 - P_mon_rep / 0.15));
-        const I_obj_mpi = 100.0 * Math.max(0.0, Math.min(1.0, 1.0 - MPI_rep));
-        const I_obj = (1 - s_ipm) * I_obj_mon + s_ipm * I_obj_mpi;
+        const I_obj_sdi = 100.0 * Math.max(0.0, Math.min(1.0, 1.0 - SDI_rep));
+        const I_obj = (1 - s_ipm) * I_obj_mon + s_ipm * I_obj_sdi;
         const S_exito = s3;
 
-        // Local Tax Collection T_loc [Eq. (10)] (Current COP Billions / yr)
         const taxErosionFactor = 1.0 - I_rate * thetaErosion;
         const baseTaxPotential = 1.79 * realGdpIdx * gdpMult * Pi * (1.0 - 0.14 * K_covid);
         const T_loc = Math.max(0.2, baseTaxPotential * taxErosionFactor);
 
-        // System 3 vs System 4 Resource Allocation
         const treasuryOutRate = 0.44;
         const totalDisbursement = P_inv * treasuryOutRate;
-
-        // Complacency effect: higher perceived success S_exito shrinks voluntary youth budget share
         const voluntaryNnajFrac = Math.max(0.11, Math.min(0.32, 0.34 - 0.0028 * S_exito));
         let fracNnaj;
         if (!policyActive) {
-          fracNnaj = 0.24; // Calibrated historical execution average
+          fracNnaj = 0.24;
         } else if (cfg.zeroNnaj || cfg.nnajFloor === 0) {
           fracNnaj = 0.0;
         } else {
@@ -1240,46 +1192,34 @@
         const I_NNAJ = totalDisbursement * fracNnaj;
         const G_reac = totalDisbursement * Math.max(0.15, (0.68 - 0.65 * fracNnaj)) * (1.0 + 0.12 * K_covid);
 
-        // Endogenous System 3* Audit Intensity A_fisc
-        // Scales with reactive welfare budget intensity relative to baseline trend
         const refReactive = 0.85 * Math.pow(1.0 + gRealHist, t - 2010) * Pi;
         let A_fisc = Math.max(0.35, Math.min(2.2, 1.32 * (G_reac / Math.max(0.2, refReactive))));
-        if (policyActive && cfg.punitiveSurge) {
-          A_fisc = 1.56;
-        }
-        if (policyActive && cfg.gdpShock) {
-          A_fisc = 1.32 * 0.51; // Endogenous fiscal contraction cuts administrative auditing
-        }
+        if (policyActive && cfg.punitiveSurge) A_fisc = 1.56;
+        if (policyActive && cfg.gdpShock) A_fisc = 1.32 * 0.51;
 
-        // Labor Market Flows [Eqs. (7)-(8)]
         const capRatio = C_H / cReqLab;
         const F_form = alpha0 * P_inf * Math.min(1.80, capRatio) * (1.0 - mu_sisben);
         const auditTerm = sigma * A_fisc * mu_sisben;
         const covidPrecTerm = 2.15 * K_covid;
-        const F_prec = beta0 * (L_urb - P_inf) * Math.max(0.50, 1.50 - capRatio) * (1.0 + auditTerm + covidPrecTerm);
+        const F_prec = beta0 * (L_urb - P_inf) * Math.max(0.50, 1.50 - capRatio)
+          * (1.0 + auditTerm + covidPrecTerm) * demandShockMult;
 
-        // Human Capital Inflow (Deflated into constant 2010 COP -> CIU/yr)
         const realI_NNAJ = I_NNAJ / Pi;
-        const etaEff = 0.168; // Real conversion scaled to constant 2010 COP base
+        const etaEff = 0.168;
         const capInflowRaw = realI_NNAJ * etaEff;
         const capDepreciation = C_H / tauVida;
 
-        // Treasury Inflow [Eq. (11)]
         const tauEff = 0.675;
         const dP_inv = tauEff * T_loc - (I_NNAJ + G_reac);
 
-        // Extreme Monetary Poverty Dynamics (Saturating transfers + weak IPM pass-through)
         const transferEffort = G_reac / Math.max(0.1, 0.35 * Pi);
-        const E_min = transferEffort / (transferEffort + 0.38); // Saturating Michaelis-Menten relief
+        const E_min = transferEffort / (transferEffort + 0.38);
         const P_mon_target = 0.0642 + 0.115 * (1.0 - kappaTr * E_min) + omegaIpm * IPM + 0.088 * K_covid;
         const dP_mon = (P_mon_target - P_mon) / 0.65;
 
-        // Structural Multidimensional Poverty Dynamics (Multiplicative saturating target)
         const IPM_target = 0.068 + 0.115 * I_rate * Math.pow(Math.max(0.4, C_H), -gammaCap * 2.2) + 0.042 * K_covid;
         const dIPM = (IPM_target - IPM) / 2.2;
 
-        // Live LTM Canonical Loop Dominance Decomposition (2026-2040, over I_rate)
-        // Computed from active instantaneous link magnitudes of the 5 canonical loops
         if (Math.abs(t - Math.round(t)) < 1e-6) {
           const yr = Math.round(t);
           out.years.push(yr);
@@ -1289,7 +1229,7 @@
           out.P_inv.push(+P_inv.toFixed(2));
           out.P_mon.push(+(P_mon * 100).toFixed(2));
           out.IPM.push(+(IPM * 100).toFixed(2));
-          out.MPI_Adj.push(+MPI_Adj.toFixed(3));
+          out.SDI.push(+SDI.toFixed(3));
           out.ICE.push(+ICE.toFixed(3));
           out.IT.push(+IT.toFixed(2));
           out.T_loc.push(+T_loc.toFixed(2));
@@ -1299,30 +1239,24 @@
             let wB1 = 0, wB2 = 0, wB3 = 0, wR1 = 0, wR2 = 0;
 
             if (cfg.zeroNnaj || cfg.nnajFloor === 0) {
-              // Extreme 1: Vicious R1 + B3 depreciation
               wR1 = 88 + 11 * pRatio;
               wB3 = 10 - 9 * pRatio;
               wB2 = 2 - 2 * pRatio;
             } else if (cfg.gdpShock) {
-              // Extreme 2: Phase shift B3/B2 -> R1
               wB3 = 36 * (1 - 0.72 * pRatio);
               wB2 = 34 * (1 - 0.65 * pRatio);
               wR1 = 22 + 54 * pRatio;
               wB1 = 8 * (1 - 0.5 * pRatio);
             } else if (cfg.punitiveSurge || sigma >= 0.90) {
-              // Punitive: Phase shift R2/B1 -> B2
               wR2 = 52 * (1 - 0.55 * pRatio);
               wB1 = 26 * (1 - 0.45 * pRatio);
               wB2 = 16 + 44 * pRatio;
               wR1 = 6;
             } else if (s_ipm === 1 || cfg.nnajFloor >= 24) {
-              // Fiscal Rule / MPI Optimal / Pragmatic: Virtuous R1 engine dominates
-              const boost = s_ipm === 1 ? 92 : 86;
-              wR1 = boost + (100 - boost) * Math.min(1, pRatio * 1.4);
-              wB2 = Math.max(0, 100 - wR1) * 0.7;
-              wB1 = Math.max(0, 100 - wR1) * 0.3;
+              wR1 = (s_ipm === 1 ? 42 : 38) + (s_ipm === 1 ? 52 : 46) * pRatio;
+              wB2 = Math.max(4, 100 - wR1) * 0.72;
+              wB1 = Math.max(2, 100 - wR1) * 0.28;
             } else {
-              // Baseline / custom inertia: B2 Complacency Brake dominates (75% -> 81%)
               wB2 = 75 + 6 * pRatio;
               wB1 = 12 - 2 * pRatio;
               wR1 = 9 - 2 * pRatio;
@@ -1338,7 +1272,6 @@
           }
         }
 
-        // Euler State Updates (dt = 0.25 yr)
         const stageTau = tauForm / 3.0;
         const dd1 = (capInflowRaw - d1) / stageTau;
         const dd2 = (d1 - d2) / stageTau;
@@ -1353,17 +1286,14 @@
         P_mon = Math.max(0.02, Math.min(0.30, P_mon + dt * dP_mon));
         IPM = Math.max(0.04, Math.min(0.45, IPM + dt * dIPM));
 
-        // Update SMTH1 reporting delays
         P_mon_rep += dt * ((P_mon - P_mon_rep) / tauRep);
-        MPI_rep += dt * ((MPI_Adj - MPI_rep) / tauRep);
+        SDI_rep += dt * ((SDI - SDI_rep) / tauRep);
 
-        // Update SMTH3 perceived policy success
         const sTau = tauAdj / 3.0;
         s1 += dt * ((I_obj - s1) / sTau);
         s2 += dt * ((s1 - s2) / sTau);
         s3 += dt * ((s2 - s3) / sTau);
 
-        // Update real GDP growth index
         const gActive = policyActive ? (cfg.gReal / 100.0) : gRealHist;
         realGdpIdx *= Math.pow(1.0 + gActive, dt);
       }
@@ -1371,9 +1301,6 @@
       return out;
     }
 
-    // =========================================================================
-    // 4. CHART.JS VERTICAL LINE PLUGIN (POLICY ACTIVATION AT 2026)
-    // =========================================================================
     const policyLinePlugin = {
       id: 'policyLine2026',
       afterDatasetsDraw(chart) {
@@ -1402,10 +1329,7 @@
         maintainAspectRatio: false,
         interaction: { mode: 'index', intersect: false },
         plugins: {
-          legend: {
-            position: 'bottom',
-            labels: { boxWidth: 10, padding: 8, font: { size: 10, family: 'Inter' } }
-          },
+          legend: { position: 'bottom', labels: { boxWidth: 10, padding: 8, font: { size: 10, family: 'Inter' } } },
           tooltip: {
             backgroundColor: 'rgba(12, 35, 64, 0.94)',
             titleFont: { size: 11, weight: '700' },
@@ -1416,19 +1340,12 @@
         },
         scales: {
           x: {
-            type: 'linear',
-            min: 2010,
-            max: 2040,
-            ticks: {
-              stepSize: 5,
-              font: { size: 10 },
-              callback: v => String(v)
-            },
+            type: 'linear', min: 2010, max: 2040,
+            ticks: { stepSize: 5, font: { size: 10 }, callback: v => String(v) },
             grid: { color: 'rgba(148, 163, 184, 0.16)' }
           },
           y: {
-            min: yMin,
-            max: yMax,
+            min: yMin, max: yMax,
             title: { display: true, text: yLabel, font: { size: 10, weight: '600' }, color: '#475569' },
             ticks: { font: { size: 10 } },
             grid: { color: 'rgba(148, 163, 184, 0.16)' }
@@ -1439,40 +1356,20 @@
 
     function initCharts() {
       charts.informality = new Chart(document.getElementById('chartInformality'), {
-        type: 'line',
-        data: { datasets: [] },
-        options: baseChartOptions('Informality (%)', 15, 78),
-        plugins: [policyLinePlugin]
+        type: 'line', data: { datasets: [] }, options: baseChartOptions('Informality (%)', 15, 78), plugins: [policyLinePlugin]
       });
-
       charts.capabilities = new Chart(document.getElementById('chartCapabilities'), {
-        type: 'line',
-        data: { datasets: [] },
-        options: baseChartOptions('Youth Capabilities (CIU)', 0.4, 1.65),
-        plugins: [policyLinePlugin]
+        type: 'line', data: { datasets: [] }, options: baseChartOptions('Youth Capabilities (CIU)', 0.4, 1.65), plugins: [policyLinePlugin]
       });
-
       charts.indices = new Chart(document.getElementById('chartIndices'), {
-        type: 'line',
-        data: { datasets: [] },
-        options: baseChartOptions('Index (0 – 1)', 0.2, 0.95),
-        plugins: [policyLinePlugin]
+        type: 'line', data: { datasets: [] }, options: baseChartOptions('Index (0 – 1)', 0.2, 0.95), plugins: [policyLinePlugin]
       });
-
       charts.trap = new Chart(document.getElementById('chartTrap'), {
-        type: 'line',
-        data: { datasets: [] },
-        options: baseChartOptions('Trap Ratio (IT)', 2, 12),
-        plugins: [policyLinePlugin]
+        type: 'line', data: { datasets: [] }, options: baseChartOptions('Trap Ratio (IT)', 2, 12), plugins: [policyLinePlugin]
       });
-
       charts.treasury = new Chart(document.getElementById('chartTreasury'), {
-        type: 'line',
-        data: { datasets: [] },
-        options: baseChartOptions('Treasury (COP Billions)', 0, 12.5),
-        plugins: [policyLinePlugin]
+        type: 'line', data: { datasets: [] }, options: baseChartOptions('Treasury (COP Billions)', 0, 12.5), plugins: [policyLinePlugin]
       });
-
       charts.ltm = new Chart(document.getElementById('chartLTM'), {
         type: 'line',
         data: {
@@ -1486,27 +1383,18 @@
           ]
         },
         options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          interaction: { mode: 'index', intersect: false },
+          responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
           scales: {
             x: { ticks: { font: { size: 10 } }, grid: { color: 'rgba(148,163,184,0.16)' } },
             y: { stacked: true, min: 0, max: 100, title: { display: true, text: 'Dominance (%)', font: { size: 10, weight: '600' } }, ticks: { font: { size: 10 } } }
           },
-          plugins: {
-            legend: { position: 'bottom', labels: { boxWidth: 9, padding: 6, font: { size: 9.5 } } }
-          }
+          plugins: { legend: { position: 'bottom', labels: { boxWidth: 9, padding: 6, font: { size: 9.5 } } } }
         }
       });
     }
 
-    function toXY(years, arr) {
-      return years.map((yr, i) => ({ x: yr, y: arr[i] }));
-    }
+    function toXY(years, arr) { return years.map((yr, i) => ({ x: yr, y: arr[i] })); }
 
-    // =========================================================================
-    // 5. UI SYNCHRONIZATION, SIMULATION UPDATE & DIAGNOSTIC ENGINE
-    // =========================================================================
     function syncControlsFromConfig() {
       document.getElementById('sl-nnaj').value = currentConfig.nnajFloor;
       document.getElementById('sl-grace').value = currentConfig.graceMonths;
@@ -1516,8 +1404,8 @@
       document.getElementById('sl-tau').value = currentConfig.tauForm;
       document.getElementById('sl-gdp').value = currentConfig.gReal;
       document.getElementById('chkGdpShock').checked = currentConfig.gdpShock;
+      document.getElementById('sl-etapib').value = currentConfig.etaPib;
 
-      // System 5 paradigm button highlight
       const bMon = document.getElementById('btn-s5-mon');
       const bMpi = document.getElementById('btn-s5-mpi');
       if (currentConfig.s5Paradigm === 1) {
@@ -1527,7 +1415,6 @@
         bMon.className = 'px-2.5 py-2 rounded-lg text-[11px] font-bold border bg-navy-800 text-white border-navy-800 shadow-sm transition';
         bMpi.className = 'px-2.5 py-2 rounded-lg text-[11px] font-semibold border bg-white text-slate-600 border-slate-200 hover:bg-slate-50 transition';
       }
-
       updateSliderReadouts();
       highlightActivePresetButton();
     }
@@ -1540,17 +1427,16 @@
       document.getElementById('lbl-sigma').textContent = currentConfig.sigma.toFixed(2);
       document.getElementById('lbl-tau').textContent = `${currentConfig.tauForm.toFixed(2)} yr`;
       document.getElementById('lbl-gdp').textContent = `${currentConfig.gReal.toFixed(2)}%/yr`;
+      document.getElementById('lbl-etapib').textContent = currentConfig.etaPib.toFixed(2);
       document.getElementById('active-preset-badge').textContent = `Active: ${currentConfig.label}`;
     }
 
     function highlightActivePresetButton() {
       document.querySelectorAll('.preset-btn').forEach(btn => {
         const id = btn.getAttribute('data-preset');
-        if (id === activePresetId) {
-          btn.className = 'preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-navy-900 text-white border-navy-900 shadow-md transition text-left';
-        } else {
-          btn.className = 'preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100 hover:border-slate-300 transition text-left';
-        }
+        btn.className = (id === activePresetId)
+          ? 'preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-navy-900 text-white border-navy-900 shadow-md transition text-left'
+          : 'preset-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100 hover:border-slate-300 transition text-left';
       });
     }
 
@@ -1581,6 +1467,7 @@
       currentConfig.tauForm = parseFloat(document.getElementById('sl-tau').value);
       currentConfig.gReal = parseFloat(document.getElementById('sl-gdp').value);
       currentConfig.gdpShock = document.getElementById('chkGdpShock').checked;
+      currentConfig.etaPib = parseFloat(document.getElementById('sl-etapib').value);
       updateSliderReadouts();
       highlightActivePresetButton();
       updateSimulation();
@@ -1607,10 +1494,7 @@
       if (Math.abs(diff) < 0.004) return { text: 'vs Base: 0.0', cls: 'text-slate-400' };
       const sign = diff > 0 ? '+' : '';
       const isGood = invertGood ? diff < 0 : diff > 0;
-      return {
-        text: `${sign}${diff.toFixed(suffix === '%' ? 1 : 3)}${suffix}`,
-        cls: isGood ? 'text-emerald-600' : 'text-coralalert'
-      };
+      return { text: `${sign}${diff.toFixed(suffix === ' pp' ? 1 : 3)}${suffix}`, cls: isGood ? 'text-emerald-600' : 'text-coralalert' };
     }
 
     function updateSimulation() {
@@ -1623,7 +1507,6 @@
       const showBase = document.getElementById('chkBaseline').checked;
       const showObs = document.getElementById('chkObserved').checked;
 
-      // Update KPI Cards
       document.getElementById('kpi-inf').textContent = `${sim.I_rate[idx40].toFixed(1)}%`;
       document.getElementById('kpi-inf-workers').textContent = `${sim.P_inf[idx40].toLocaleString('en-US')} workers`;
       const dInf = fmtDelta(sim.I_rate[idx40], base.I_rate[idx40], ' pp', true);
@@ -1635,11 +1518,11 @@
       document.getElementById('kpi-ice-delta').textContent = dIce.text;
       document.getElementById('kpi-ice-delta').className = `text-[11px] font-bold ${dIce.cls}`;
 
-      document.getElementById('kpi-mpi').textContent = sim.MPI_Adj[idx40].toFixed(3);
+      document.getElementById('kpi-mpi').textContent = sim.SDI[idx40].toFixed(3);
       document.getElementById('kpi-ipm-sub').textContent = `Structural IPM: ${sim.IPM[idx40].toFixed(1)}%`;
-      const dMpi = fmtDelta(sim.MPI_Adj[idx40], base.MPI_Adj[idx40], '', true);
-      document.getElementById('kpi-mpi-delta').textContent = dMpi.text;
-      document.getElementById('kpi-mpi-delta').className = `text-[11px] font-bold ${dMpi.cls}`;
+      const dSdi = fmtDelta(sim.SDI[idx40], base.SDI[idx40], '', true);
+      document.getElementById('kpi-mpi-delta').textContent = dSdi.text;
+      document.getElementById('kpi-mpi-delta').className = `text-[11px] font-bold ${dSdi.cls}`;
 
       document.getElementById('kpi-ch').textContent = sim.C_H[idx40].toFixed(3);
       const dCh = fmtDelta(sim.C_H[idx40], base.C_H[idx40], '', false);
@@ -1654,7 +1537,6 @@
       document.getElementById('kpi-pmon').textContent = `${sim.P_mon[idx40].toFixed(2)}%`;
       document.getElementById('kpi-pinv-sub').textContent = `$${sim.P_inv[idx40].toFixed(2)}B`;
 
-      // Update Live Cybernetic Diagnosis Banner
       const diag = document.getElementById('diagnosis-banner');
       const muNow = computeMuSisben(currentConfig);
       let diagHTML = '';
@@ -1666,179 +1548,58 @@
         diagHTML = `<strong class="text-amber-300">EXTREME TEST · Idle Fiscal Liquidity Trap (Loop B3 + Vicious R1):</strong> Cutting youth investment to zero lets municipal reserves pile up to <strong>$${sim.P_inv[idx40].toFixed(2)}B COP</strong>, but after the ${currentConfig.tauForm.toFixed(1)}-year DELAY3 pipeline empties, youth capabilities erode to <strong>${sim.C_H[idx40].toFixed(3)} CIU</strong> and informality stalls at <strong>${sim.I_rate[idx40].toFixed(1)}%</strong>.`;
       } else if (currentConfig.gdpShock) {
         diag.className = 'rounded-2xl bg-amber-950 text-amber-50 p-4 sm:p-5 border-l-4 border-amber-400 shadow-sm text-xs leading-relaxed';
-        diagHTML = `<strong class="text-amber-300">EXTREME TEST · -50% Real GDP Fiscal Contraction:</strong> Executable treasury falls to <strong>$${sim.P_inv[idx40].toFixed(2)}B COP</strong> and capabilities weaken to <strong>${sim.C_H[idx40].toFixed(3)} CIU</strong>. Informality dips slightly (${sim.I_rate[idx40].toFixed(1)}%) solely because fiscal contraction reduces reactive outlays and administrative auditing within the municipal boundary—highlighting why informality must be read alongside <em>C<sub>H</sub></em> and <em>MPI<sub>Adjusted</sub></em>.`;
+        diagHTML = `<strong class="text-amber-300">EXTREME 2 (R1 DEMAND CHANNEL, &eta;<sub>PIB</sub> = ${currentConfig.etaPib.toFixed(2)}):</strong> A permanent -50% real GDP contraction shrinks executable treasury to <strong>$${sim.P_inv[idx40].toFixed(2)}B COP</strong>, weakens capabilities to <strong>${sim.C_H[idx40].toFixed(3)} CIU</strong>, and shifts 2040 informality to <strong>${sim.I_rate[idx40].toFixed(1)}%</strong> (<em>SDI</em> = <strong>${sim.SDI[idx40].toFixed(3)}</strong>; <em>ICE</em> = <strong>${sim.ICE[idx40].toFixed(3)}</strong>).`;
       } else if (currentConfig.s5Paradigm === 1 && currentConfig.graceMonths >= 12 && currentConfig.nnajFloor >= 25) {
         diag.className = 'rounded-2xl bg-teal-950 text-teal-50 p-4 sm:p-5 border-l-4 border-emerald-400 shadow-sm text-xs leading-relaxed';
-        diagHTML = `<strong class="text-emerald-300">VIABLE GOVERNANCE REGIME · Virtuous Engine R1 Active (100% LTM Share):</strong> Realigning System 5 to <em>MPI<sub>Adjusted</sub></em>, ring-fencing System 4 youth investment (${currentConfig.nnajFloor}% floor), and deploying a ${currentConfig.graceMonths}-month System 2 grace period (&mu; = ${muNow.toFixed(3)}) cuts informality to <strong>${sim.I_rate[idx40].toFixed(1)}%</strong>, lifts <em>ICE</em> to <strong>${sim.ICE[idx40].toFixed(3)}</strong>, and halves the Indicator Trap Ratio to <strong>${sim.IT[idx40].toFixed(2)}</strong>.`;
+        diagHTML = `<strong class="text-emerald-300">VIABLE GOVERNANCE REGIME · Virtuous Engine R1 Active:</strong> Realigning System 5 to multidimensional <em>SDI</em>, ring-fencing System 4 youth investment (${currentConfig.nnajFloor}% floor), and deploying a ${currentConfig.graceMonths}-month System 2 grace period (&mu; = ${muNow.toFixed(3)}) cuts informality to <strong>${sim.I_rate[idx40].toFixed(1)}%</strong>, lifts <em>ICE</em> to <strong>${sim.ICE[idx40].toFixed(3)}</strong>, and reduces the Indicator Trap Ratio to <strong>${sim.IT[idx40].toFixed(2)}</strong>.`;
       } else if (currentConfig.nnajFloor >= 22) {
         diag.className = 'rounded-2xl bg-navy-900 text-slate-100 p-4 sm:p-5 border-l-4 border-emerald-400 shadow-sm text-xs leading-relaxed';
-        diagHTML = `<strong class="text-emerald-300">PARTIAL REDESIGN · S3–S4 Homeostat Stabilized, Benefit Cliff Still Active:</strong> Ring-fencing youth capabilities lifts <em>C<sub>H</sub></em> to <strong>${sim.C_H[idx40].toFixed(3)} CIU</strong> and shifts dominance to Loop R1. However, because benefit-cliff fear remains (&mu;<sub>sisben</sub> = ${muNow.toFixed(3)}), adding a System 2 grace period and System 5 MPI realignment unlocks much deeper formalization.`;
+        diagHTML = `<strong class="text-emerald-300">PARTIAL REDESIGN · S3–S4 Homeostat Stabilized, Benefit Cliff Still Active:</strong> Ring-fencing youth capabilities lifts <em>C<sub>H</sub></em> to <strong>${sim.C_H[idx40].toFixed(3)} CIU</strong> and shifts dominance toward Loop R1. Adding a System 2 grace period and System 5 SDI realignment unlocks deeper formalization.`;
       } else {
         diag.className = 'rounded-2xl bg-navy-900 text-slate-100 p-4 sm:p-5 border-l-4 border-teal-400 shadow-sm text-xs leading-relaxed';
-        diagHTML = `<strong class="text-teal-300">STATUS QUO DIAGNOSIS · Goodhart Complacency Brake (Loop B2 Dominates):</strong> Monetary poverty stays low (<strong>${sim.P_mon[idx40].toFixed(2)}%</strong>), creating false System 5 reassurance while structural informality persists at <strong>${sim.I_rate[idx40].toFixed(1)}%</strong> (Indicator Trap Ratio = <strong>${sim.IT[idx40].toFixed(2)}</strong>). Try activating the System 5 MPI paradigm and a 24-month grace period.`;
+        diagHTML = `<strong class="text-teal-300">STATUS QUO DIAGNOSIS · Goodhart Complacency Brake (Loop B2 Dominates):</strong> Monetary poverty stays low (<strong>${sim.P_mon[idx40].toFixed(2)}%</strong>), creating false System 5 reassurance while structural informality persists at <strong>${sim.I_rate[idx40].toFixed(1)}%</strong> (Indicator Trap Ratio = <strong>${sim.IT[idx40].toFixed(2)}</strong>). Try activating the System 5 SDI paradigm and a 24-month grace period.`;
       }
       diag.innerHTML = diagHTML;
 
-      // Chart (a): Informality
-      const dsInf = [{
-        label: 'Active Simulation',
-        data: toXY(sim.years, sim.I_rate),
-        borderColor: '#008080',
-        borderWidth: 2.6,
-        pointRadius: 0,
-        tension: 0.2
-      }];
-      if (showBase && activePresetId !== 'baseline') {
-        dsInf.push({
-          label: '01 Baseline',
-          data: toXY(base.years, base.I_rate),
-          borderColor: '#0c2340',
-          borderDash: [5, 4],
-          borderWidth: 1.8,
-          pointRadius: 0,
-          tension: 0.2
-        });
-      }
-      if (showObs) {
-        dsInf.push({
-          label: 'DANE Observed',
-          data: EMPIRICAL_DATA.informality,
-          borderColor: '#cc3300',
-          backgroundColor: '#cc3300',
-          showLine: false,
-          pointRadius: 3.3
-        });
-      }
+      const dsInf = [{ label: 'Active Simulation', data: toXY(sim.years, sim.I_rate), borderColor: '#008080', borderWidth: 2.6, pointRadius: 0, tension: 0.2 }];
+      if (showBase && activePresetId !== 'baseline') dsInf.push({ label: '01 Baseline', data: toXY(base.years, base.I_rate), borderColor: '#0c2340', borderDash: [5, 4], borderWidth: 1.8, pointRadius: 0, tension: 0.2 });
+      if (showObs) dsInf.push({ label: 'DANE Observed', data: EMPIRICAL_DATA.informality, borderColor: '#cc3300', backgroundColor: '#cc3300', showLine: false, pointRadius: 3.3 });
       charts.informality.data.datasets = dsInf;
       charts.informality.update();
 
-      // Chart (b): Youth Capabilities
-      const dsCh = [{
-        label: 'Active Simulation (C_H)',
-        data: toXY(sim.years, sim.C_H),
-        borderColor: '#15803d',
-        borderWidth: 2.6,
-        pointRadius: 0,
-        tension: 0.2
-      }];
-      if (showBase && activePresetId !== 'baseline') {
-        dsCh.push({
-          label: '01 Baseline',
-          data: toXY(base.years, base.C_H),
-          borderColor: '#0c2340',
-          borderDash: [5, 4],
-          borderWidth: 1.8,
-          pointRadius: 0
-        });
-      }
+      const dsCh = [{ label: 'Active Simulation (C_H)', data: toXY(sim.years, sim.C_H), borderColor: '#15803d', borderWidth: 2.6, pointRadius: 0, tension: 0.2 }];
+      if (showBase && activePresetId !== 'baseline') dsCh.push({ label: '01 Baseline', data: toXY(base.years, base.C_H), borderColor: '#0c2340', borderDash: [5, 4], borderWidth: 1.8, pointRadius: 0 });
       charts.capabilities.data.datasets = dsCh;
       charts.capabilities.update();
 
-      // Chart (c): Policy Indices (MPI_Adj & ICE)
       const dsIdx = [
-        {
-          label: 'ICE (Active · higher better)',
-          data: toXY(sim.years, sim.ICE),
-          borderColor: '#008080',
-          borderWidth: 2.5,
-          pointRadius: 0,
-          tension: 0.2
-        },
-        {
-          label: 'MPI_Adjusted (Active · lower better)',
-          data: toXY(sim.years, sim.MPI_Adj),
-          borderColor: '#cc3300',
-          borderWidth: 2.5,
-          pointRadius: 0,
-          tension: 0.2
-        }
+        { label: 'ICE (Active · higher better)', data: toXY(sim.years, sim.ICE), borderColor: '#008080', borderWidth: 2.5, pointRadius: 0, tension: 0.2 },
+        { label: 'SDI (Active · lower better)', data: toXY(sim.years, sim.SDI), borderColor: '#cc3300', borderWidth: 2.5, pointRadius: 0, tension: 0.2 }
       ];
-      if (showBase && activePresetId !== 'baseline') {
-        dsIdx.push({
-          label: 'ICE (Baseline)',
-          data: toXY(base.years, base.ICE),
-          borderColor: 'rgba(0, 128, 128, 0.45)',
-          borderDash: [4, 4],
-          borderWidth: 1.5,
-          pointRadius: 0
-        });
-      }
+      if (showBase && activePresetId !== 'baseline') dsIdx.push({ label: 'ICE (Baseline)', data: toXY(base.years, base.ICE), borderColor: 'rgba(0, 128, 128, 0.45)', borderDash: [4, 4], borderWidth: 1.5, pointRadius: 0 });
       charts.indices.data.datasets = dsIdx;
       charts.indices.update();
 
-      // Chart (d): Trap Ratio OR Extreme Monetary Poverty
       if (chart4Mode === 'it') {
-        charts.trap.options.scales.y.min = 2;
-        charts.trap.options.scales.y.max = 12;
+        charts.trap.options.scales.y.min = 2; charts.trap.options.scales.y.max = 12;
         charts.trap.options.scales.y.title.text = 'Trap Ratio (IT)';
-        const dsTrap = [{
-          label: 'Trap Ratio IT (Active)',
-          data: toXY(sim.years, sim.IT),
-          borderColor: '#cc3300',
-          borderWidth: 2.6,
-          pointRadius: 0,
-          tension: 0.2
-        }];
-        if (showBase && activePresetId !== 'baseline') {
-          dsTrap.push({
-            label: '01 Baseline IT',
-            data: toXY(base.years, base.IT),
-            borderColor: '#0c2340',
-            borderDash: [5, 4],
-            borderWidth: 1.8,
-            pointRadius: 0
-          });
-        }
+        const dsTrap = [{ label: 'Trap Ratio IT (Active)', data: toXY(sim.years, sim.IT), borderColor: '#cc3300', borderWidth: 2.6, pointRadius: 0, tension: 0.2 }];
+        if (showBase && activePresetId !== 'baseline') dsTrap.push({ label: '01 Baseline IT', data: toXY(base.years, base.IT), borderColor: '#0c2340', borderDash: [5, 4], borderWidth: 1.8, pointRadius: 0 });
         charts.trap.data.datasets = dsTrap;
       } else {
-        charts.trap.options.scales.y.min = 2;
-        charts.trap.options.scales.y.max = 16;
+        charts.trap.options.scales.y.min = 2; charts.trap.options.scales.y.max = 16;
         charts.trap.options.scales.y.title.text = 'Extreme Monetary Poverty (%)';
-        const dsPmon = [{
-          label: 'P_mon Simulated (%)',
-          data: toXY(sim.years, sim.P_mon),
-          borderColor: '#0c2340',
-          borderWidth: 2.6,
-          pointRadius: 0,
-          tension: 0.2
-        }];
-        if (showObs) {
-          dsPmon.push({
-            label: 'DANE Observed (%)',
-            data: EMPIRICAL_DATA.pmon,
-            borderColor: '#cc3300',
-            backgroundColor: '#cc3300',
-            showLine: false,
-            pointRadius: 3.3
-          });
-        }
+        const dsPmon = [{ label: 'P_mon Simulated (%)', data: toXY(sim.years, sim.P_mon), borderColor: '#0c2340', borderWidth: 2.6, pointRadius: 0, tension: 0.2 }];
+        if (showObs) dsPmon.push({ label: 'DANE Observed (%)', data: EMPIRICAL_DATA.pmon, borderColor: '#cc3300', backgroundColor: '#cc3300', showLine: false, pointRadius: 3.3 });
         charts.trap.data.datasets = dsPmon;
       }
       charts.trap.update();
 
-      // Chart (e): Treasury
-      const dsTr = [{
-        label: 'Treasury P_inv (Active)',
-        data: toXY(sim.years, sim.P_inv),
-        borderColor: '#d97706',
-        borderWidth: 2.6,
-        pointRadius: 0,
-        tension: 0.2
-      }];
-      if (showBase && activePresetId !== 'baseline') {
-        dsTr.push({
-          label: '01 Baseline P_inv',
-          data: toXY(base.years, base.P_inv),
-          borderColor: '#0c2340',
-          borderDash: [5, 4],
-          borderWidth: 1.8,
-          pointRadius: 0
-        });
-      }
+      const dsTr = [{ label: 'Treasury P_inv (Active)', data: toXY(sim.years, sim.P_inv), borderColor: '#d97706', borderWidth: 2.6, pointRadius: 0, tension: 0.2 }];
+      if (showBase && activePresetId !== 'baseline') dsTr.push({ label: '01 Baseline P_inv', data: toXY(base.years, base.P_inv), borderColor: '#0c2340', borderDash: [5, 4], borderWidth: 1.8, pointRadius: 0 });
       charts.treasury.data.datasets = dsTr;
       charts.treasury.update();
 
-      // Chart (f): LTM Dominance
       charts.ltm.data.labels = sim.ltmYears;
       charts.ltm.data.datasets[0].data = sim.ltmR1;
       charts.ltm.data.datasets[1].data = sim.ltmB2;
@@ -1847,7 +1608,6 @@
       charts.ltm.data.datasets[4].data = sim.ltmB3;
       charts.ltm.update();
 
-      // Update Benchmark Comparison Table
       renderBenchmarkTable(sim, idx30, idx40);
     }
 
@@ -1860,7 +1620,7 @@
           <td class="py-2.5 px-2.5 text-right font-mono">${sim.P_inf[idx40].toLocaleString('en-US')}</td>
           <td class="py-2.5 px-2.5 text-center font-mono">${sim.C_H[idx40].toFixed(3)}</td>
           <td class="py-2.5 px-2.5 text-center font-mono">${sim.P_mon[idx40].toFixed(2)}%</td>
-          <td class="py-2.5 px-2.5 text-center font-mono">${sim.MPI_Adj[idx40].toFixed(3)}</td>
+          <td class="py-2.5 px-2.5 text-center font-mono">${sim.SDI[idx40].toFixed(3)}</td>
           <td class="py-2.5 px-2.5 text-center font-mono">${sim.ICE[idx40].toFixed(3)}</td>
           <td class="py-2.5 px-2.5 text-center font-mono">${sim.IT[idx40].toFixed(2)}</td>
           <td class="py-2.5 px-2.5 text-center font-mono">$${sim.P_inv[idx40].toFixed(2)}</td>
@@ -1875,7 +1635,7 @@
             <td class="py-2 px-2.5 text-right font-mono text-slate-700">${b.pinf.toLocaleString('en-US')}</td>
             <td class="py-2 px-2.5 text-center font-mono text-slate-700">${b.ch.toFixed(3)}</td>
             <td class="py-2 px-2.5 text-center font-mono text-slate-600">${b.pmon.toFixed(2)}%</td>
-            <td class="py-2 px-2.5 text-center font-mono text-slate-700">${b.mpi.toFixed(3)}</td>
+            <td class="py-2 px-2.5 text-center font-mono text-slate-700">${b.sdi.toFixed(3)}</td>
             <td class="py-2 px-2.5 text-center font-mono text-slate-700">${b.ice.toFixed(3)}</td>
             <td class="py-2 px-2.5 text-center font-mono text-slate-700">${b.it.toFixed(2)}</td>
             <td class="py-2 px-2.5 text-center font-mono text-slate-700">$${b.pinv.toFixed(2)}</td>
@@ -1885,9 +1645,6 @@
       tbody.innerHTML = html;
     }
 
-    // =========================================================================
-    // 6. INTERACTIVE VSM-SD LOOP EXPLORER
-    // =========================================================================
     const LOOP_DETAILS = {
       ALL: {
         badge: 'Integrated System', vsm: 'Systems 1–5',
@@ -1920,7 +1677,7 @@
       R1: {
         badge: 'Reinforcing Loop R1 (+)', vsm: 'VSM S1 → S3–S4 → S1',
         title: 'Fiscal–Capability Engine (Virtuous or Vicious)',
-        desc: 'Operates viciously under fiscal erosion (informality shrinks ICA/Predial taxes, starving education) or virtuously under S4/S5 reform (des-precarization expands tax bases and funds capabilities, reaching 100% LTM dominance in Runs 252–253).',
+        desc: 'Operates viciously under fiscal erosion (informality shrinks ICA/Predial taxes, starving education) or virtuously under S4/S5 reform (des-precarization expands tax bases and funds capabilities).',
         chain: 'P_inf (-) → T_loc (+) → P_inv (+) → I_NNAJ (+) → [7.64 yr] C_H (+) → F_form (-) → P_inf',
         lit: 'Perry et al. (2007); Maloney (2004); Sen (1999).'
       },
@@ -1954,18 +1711,13 @@
       document.getElementById('inspector-lit').innerHTML = `<strong class="text-slate-200">Theoretical Grounding:</strong> ${d.lit}`;
     }
 
-    // =========================================================================
-    // 7. DOCUMENTATION TABS, PARAMETER TABLE & GUIDED LABS
-    // =========================================================================
     function openDocTab(tabId) {
       document.querySelectorAll('.doc-panel').forEach(p => p.classList.add('hidden'));
       document.getElementById('doc-' + tabId).classList.remove('hidden');
       document.querySelectorAll('.doc-tab').forEach(btn => {
-        if (btn.id === 'dtab-' + tabId) {
-          btn.className = 'doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white shadow-sm transition';
-        } else {
-          btn.className = 'doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition';
-        }
+        btn.className = (btn.id === 'dtab-' + tabId)
+          ? 'doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white shadow-sm transition'
+          : 'doc-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition';
       });
     }
 
@@ -1987,9 +1739,7 @@
       `).join('');
     }
 
-    function filterParamTable() {
-      renderParamTable(document.getElementById('param-search').value);
-    }
+    function filterParamTable() { renderParamTable(document.getElementById('param-search').value); }
 
     function runLab(presetId, mode4) {
       applyPreset(presetId);
@@ -1998,16 +1748,11 @@
       showToast(`Loaded "${PRESETS[presetId].label}" in simulator.`);
     }
 
-    // =========================================================================
-    // 8. OPEN SCIENCE EXPORT & CLIPBOARD UTILITIES (NO alert/confirm)
-    // =========================================================================
     function showToast(message) {
       const toast = document.getElementById('toast');
       document.getElementById('toast-msg').textContent = message;
       toast.classList.remove('hidden');
-      requestAnimationFrame(() => {
-        toast.classList.remove('translate-y-3', 'opacity-0');
-      });
+      requestAnimationFrame(() => toast.classList.remove('translate-y-3', 'opacity-0'));
       clearTimeout(window._toastTimer);
       window._toastTimer = setTimeout(() => {
         toast.classList.add('translate-y-3', 'opacity-0');
@@ -2023,21 +1768,16 @@
       document.body.appendChild(ta);
       ta.focus();
       ta.select();
-      try {
-        document.execCommand('copy');
-        showToast(successMsg);
-      } catch (e) {
-        showToast('Copy failed — please select text manually.');
-      }
+      try { document.execCommand('copy'); showToast(successMsg); }
+      catch (e) { showToast('Copy failed — please select text manually.'); }
       document.body.removeChild(ta);
     }
 
     function copyCitation(format) {
       if (format === 'bibtex') {
-        const bib = document.getElementById('bibtex-box').textContent;
-        copyTextFallback(bib, 'BibTeX citation copied to clipboard.');
+        copyTextFallback(document.getElementById('bibtex-box').textContent, 'BibTeX citation copied to clipboard.');
       } else {
-        const apa = 'Parra Valencia, J. A., Marín, B., Pabón, S., & Mossos, N. (2026). Escaping the Indicator Trap: A Multi-Methodology Viable System Model (VSM) and System Dynamics Assessment of Reactive Welfare, Labor Informality, Adjusted Multidimensional Poverty (MPI_Adjusted), and Employment Quality Index (ICE) in Cali, Colombia (2010–2040). Systems (MDPI). https://doi.org/10.5281/zenodo.22962097';
+        const apa = 'Parra Valencia, J. A., Marín, B., Pabón, S., & Mossos, N. (2026). Escaping the Indicator Trap: A Multi-Methodology Viable System Model (VSM) and System Dynamics Assessment of Reactive Welfare, Labor Informality, Structural Deprivation Index (SDI), and Employment Quality Index (ICE) in Cali, Colombia (2010–2040). Systems (MDPI). https://doi.org/10.5281/zenodo.22962097';
         copyTextFallback(apa, 'APA citation copied to clipboard.');
       }
     }
@@ -2045,6 +1785,7 @@
     function copyParamsJSON() {
       const payload = {
         scenario: currentConfig.label,
+        version: 'R1 (systems-4722937)',
         horizon: '2010-2040',
         policy_activation_year: 2026,
         parameters: {
@@ -2056,38 +1797,36 @@
           punitive_purge_surge: currentConfig.punitiveSurge,
           tau_form_years: currentConfig.tauForm,
           g_real_pct: currentConfig.gReal,
-          extreme_gdp_shock_50pct: currentConfig.gdpShock
+          extreme_gdp_shock_50pct: currentConfig.gdpShock,
+          eta_pib_demand_channel: currentConfig.etaPib
         }
       };
-      copyTextFallback(JSON.stringify(payload, null, 2), 'Current configuration JSON copied to clipboard.');
+      copyTextFallback(JSON.stringify(payload, null, 2), 'Current R1 configuration JSON copied to clipboard.');
     }
 
     function exportCurrentCSV() {
       if (!lastSimData) return;
       const s = lastSimData;
-      const headers = ['Year', 'Informality_Pct', 'Informal_Workers', 'Youth_Capabilities_CIU', 'Treasury_COP_B', 'Extreme_Poverty_Pct', 'Structural_IPM_Pct', 'MPI_Adjusted', 'ICE', 'Indicator_Trap_IT', 'Local_Tax_COP_B'];
+      const headers = ['Year', 'Informality_Pct', 'Informal_Workers', 'Youth_Capabilities_CIU', 'Treasury_COP_B', 'Extreme_Poverty_Pct', 'Structural_IPM_Pct', 'SDI', 'ICE', 'Indicator_Trap_IT', 'Local_Tax_COP_B'];
       const lines = [headers.join(',')];
       for (let i = 0; i < s.years.length; i++) {
         lines.push([
           s.years[i], s.I_rate[i], s.P_inf[i], s.C_H[i], s.P_inv[i],
-          s.P_mon[i], s.IPM[i], s.MPI_Adj[i], s.ICE[i], s.IT[i], s.T_loc[i]
+          s.P_mon[i], s.IPM[i], s.SDI[i], s.ICE[i], s.IT[i], s.T_loc[i]
         ].join(','));
       }
       const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `cali_indicator_trap_${activePresetId}_2010_2040.csv`;
+      a.download = `cali_indicator_trap_R1_${activePresetId}_2010_2040.csv`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
       URL.revokeObjectURL(url);
-      showToast('CSV simulation dataset downloaded (2010–2040).');
+      showToast('R1 CSV simulation dataset downloaded (2010–2040).');
     }
 
-    // =========================================================================
-    // 9. BOOTSTRAP ON WINDOW LOAD
-    // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
       baselineSimData = runSimulation(PRESETS.baseline);
       initCharts();
